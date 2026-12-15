@@ -2,9 +2,9 @@
   "kind": "hangul-content-pack",
   "schemaVersion": 1,
   "packId": "daily-lessons",
-  "revision": 4,
+  "revision": 5,
   "title": "每日詞句",
-  "publishedAt": "2026-11-28T15:07:38.743Z",
+  "publishedAt": "2026-12-15T08:07:10.185Z",
   "items": [
     {
       "id": "lesson:2026-11-11:words:일정",
@@ -2525,7 +2525,1087 @@
       "source": "原創日課 2026-11-28 / 2026-11-28-10 · 複習",
       "lessonDate": "2026-11-28",
       "chapter": "2026-11-28 日課"
+    },
+    {
+      "id": "lesson:2026-12-02:words:산책",
+      "type": "words",
+      "text": "산책",
+      "meaning": "散步",
+      "source": "原創日課 2026-12-02 / 2026-12-02-01 · 拓展",
+      "lessonDate": "2026-12-02",
+      "chapter": "2026-12-02 日課"
+    },
+    {
+      "id": "lesson:2026-12-02:sentences:아침에 공원에서 산책해요.",
+      "type": "sentences",
+      "text": "아침에 공원에서 산책해요.",
+      "meaning": "早上在公园散步。",
+      "source": "原創日課 2026-12-02 / 2026-12-02-01 · 拓展",
+      "lessonDate": "2026-12-02",
+      "chapter": "2026-12-02 日課"
+    },
+    {
+      "id": "lesson:2026-12-02:words:식당",
+      "type": "words",
+      "text": "식당",
+      "meaning": "食堂、餐厅",
+      "source": "原創日課 2026-12-02 / 2026-12-02-02 · 拓展",
+      "lessonDate": "2026-12-02",
+      "chapter": "2026-12-02 日課"
+    },
+    {
+      "id": "lesson:2026-12-02:sentences:학교 식당에서 점심을 먹어요.",
+      "type": "sentences",
+      "text": "학교 식당에서 점심을 먹어요.",
+      "meaning": "在学校食堂吃午饭。",
+      "source": "原創日課 2026-12-02 / 2026-12-02-02 · 拓展",
+      "lessonDate": "2026-12-02",
+      "chapter": "2026-12-02 日課"
+    },
+    {
+      "id": "lesson:2026-12-02:words:아르바이트",
+      "type": "words",
+      "text": "아르바이트",
+      "meaning": "兼职、打工",
+      "source": "原創日課 2026-12-02 / 2026-12-02-03 · 拓展",
+      "lessonDate": "2026-12-02",
+      "chapter": "2026-12-02 日課"
+    },
+    {
+      "id": "lesson:2026-12-02:sentences:친구가 가게에서 아르바이트를 해요.",
+      "type": "sentences",
+      "text": "친구가 가게에서 아르바이트를 해요.",
+      "meaning": "朋友在商店做兼职。",
+      "source": "原創日課 2026-12-02 / 2026-12-02-03 · 拓展",
+      "lessonDate": "2026-12-02",
+      "chapter": "2026-12-02 日課"
+    },
+    {
+      "id": "lesson:2026-12-02:words:수학",
+      "type": "words",
+      "text": "수학",
+      "meaning": "数学",
+      "source": "原創日課 2026-12-02 / 2026-12-02-04 · 拓展",
+      "lessonDate": "2026-12-02",
+      "chapter": "2026-12-02 日課"
+    },
+    {
+      "id": "lesson:2026-12-02:sentences:오후에 수학을 공부해요.",
+      "type": "sentences",
+      "text": "오후에 수학을 공부해요.",
+      "meaning": "下午学习数学。",
+      "source": "原創日課 2026-12-02 / 2026-12-02-04 · 拓展",
+      "lessonDate": "2026-12-02",
+      "chapter": "2026-12-02 日課"
+    },
+    {
+      "id": "lesson:2026-12-02:words:시험",
+      "type": "words",
+      "text": "시험",
+      "meaning": "考试",
+      "source": "原創日課 2026-12-02 / 2026-12-02-05 · 拓展",
+      "lessonDate": "2026-12-02",
+      "chapter": "2026-12-02 日課"
+    },
+    {
+      "id": "lesson:2026-12-02:sentences:다음 주에 시험이 있어요.",
+      "type": "sentences",
+      "text": "다음 주에 시험이 있어요.",
+      "meaning": "下周有考试。",
+      "source": "原創日課 2026-12-02 / 2026-12-02-05 · 拓展",
+      "lessonDate": "2026-12-02",
+      "chapter": "2026-12-02 日課"
+    },
+    {
+      "id": "lesson:2026-12-02:words:어렵다",
+      "type": "words",
+      "text": "어렵다",
+      "meaning": "难；困难（本课谈学习难度）",
+      "source": "原創日課 2026-12-02 / 2026-12-02-06 · 拓展",
+      "lessonDate": "2026-12-02",
+      "chapter": "2026-12-02 日課"
+    },
+    {
+      "id": "lesson:2026-12-02:sentences:이 문제는 어려워요.",
+      "type": "sentences",
+      "text": "이 문제는 어려워요.",
+      "meaning": "这道题很难。",
+      "source": "原創日課 2026-12-02 / 2026-12-02-06 · 拓展",
+      "lessonDate": "2026-12-02",
+      "chapter": "2026-12-02 日課"
+    },
+    {
+      "id": "lesson:2026-12-02:words:날마다",
+      "type": "words",
+      "text": "날마다",
+      "meaning": "每天",
+      "source": "原創日課 2026-12-02 / 2026-12-02-07 · 拓展",
+      "lessonDate": "2026-12-02",
+      "chapter": "2026-12-02 日課"
+    },
+    {
+      "id": "lesson:2026-12-02:sentences:날마다 한국어를 연습해요.",
+      "type": "sentences",
+      "text": "날마다 한국어를 연습해요.",
+      "meaning": "每天练习韩语。",
+      "source": "原創日課 2026-12-02 / 2026-12-02-07 · 拓展",
+      "lessonDate": "2026-12-02",
+      "chapter": "2026-12-02 日課"
+    },
+    {
+      "id": "lesson:2026-12-02:words:이메일",
+      "type": "words",
+      "text": "이메일",
+      "meaning": "电子邮件",
+      "source": "原創日課 2026-12-02 / 2026-12-02-08 · 複習",
+      "lessonDate": "2026-12-02",
+      "chapter": "2026-12-02 日課"
+    },
+    {
+      "id": "lesson:2026-12-02:sentences:친구에게 이메일을 보내요.",
+      "type": "sentences",
+      "text": "친구에게 이메일을 보내요.",
+      "meaning": "给朋友发送电子邮件。",
+      "source": "原創日課 2026-12-02 / 2026-12-02-08 · 複習",
+      "lessonDate": "2026-12-02",
+      "chapter": "2026-12-02 日課"
+    },
+    {
+      "id": "lesson:2026-12-02:words:필요하다",
+      "type": "words",
+      "text": "필요하다",
+      "meaning": "需要；有必要",
+      "source": "原創日課 2026-12-02 / 2026-12-02-09 · 複習",
+      "lessonDate": "2026-12-02",
+      "chapter": "2026-12-02 日課"
+    },
+    {
+      "id": "lesson:2026-12-02:sentences:연습 시간이 필요해요.",
+      "type": "sentences",
+      "text": "연습 시간이 필요해요.",
+      "meaning": "需要练习时间。",
+      "source": "原創日課 2026-12-02 / 2026-12-02-09 · 複習",
+      "lessonDate": "2026-12-02",
+      "chapter": "2026-12-02 日課"
+    },
+    {
+      "id": "lesson:2026-12-02:words:선생님",
+      "type": "words",
+      "text": "선생님",
+      "meaning": "老师；先生",
+      "source": "原創日課 2026-12-02 / 2026-12-02-10 · 複習",
+      "lessonDate": "2026-12-02",
+      "chapter": "2026-12-02 日課"
+    },
+    {
+      "id": "lesson:2026-12-02:sentences:선생님께 이메일을 보내요.",
+      "type": "sentences",
+      "text": "선생님께 이메일을 보내요.",
+      "meaning": "给老师发送电子邮件。",
+      "source": "原創日課 2026-12-02 / 2026-12-02-10 · 複習",
+      "lessonDate": "2026-12-02",
+      "chapter": "2026-12-02 日課"
+    },
+    {
+      "id": "lesson:2026-12-03:words:지난달",
+      "type": "words",
+      "text": "지난달",
+      "meaning": "上个月",
+      "source": "原創日課 2026-12-03 / 1 · 拓展",
+      "lessonDate": "2026-12-03",
+      "chapter": "2026-12-03 日課"
+    },
+    {
+      "id": "lesson:2026-12-03:sentences:친구가 지난달에 고향에 갔어요.",
+      "type": "sentences",
+      "text": "친구가 지난달에 고향에 갔어요.",
+      "meaning": "朋友上个月回家乡了。",
+      "source": "原創日課 2026-12-03 / 1 · 拓展",
+      "lessonDate": "2026-12-03",
+      "chapter": "2026-12-03 日課"
+    },
+    {
+      "id": "lesson:2026-12-03:words:고향",
+      "type": "words",
+      "text": "고향",
+      "meaning": "家乡",
+      "source": "原創日課 2026-12-03 / 2 · 拓展",
+      "lessonDate": "2026-12-03",
+      "chapter": "2026-12-03 日課"
+    },
+    {
+      "id": "lesson:2026-12-03:sentences:저는 어제 고향에 돌아갔어요.",
+      "type": "sentences",
+      "text": "저는 어제 고향에 돌아갔어요.",
+      "meaning": "我昨天回家乡了。",
+      "source": "原創日課 2026-12-03 / 2 · 拓展",
+      "lessonDate": "2026-12-03",
+      "chapter": "2026-12-03 日課"
+    },
+    {
+      "id": "lesson:2026-12-03:words:냉장고",
+      "type": "words",
+      "text": "냉장고",
+      "meaning": "冰箱",
+      "source": "原創日課 2026-12-03 / 3 · 拓展",
+      "lessonDate": "2026-12-03",
+      "chapter": "2026-12-03 日課"
+    },
+    {
+      "id": "lesson:2026-12-03:sentences:냉장고 안에 우유가 있어요.",
+      "type": "sentences",
+      "text": "냉장고 안에 우유가 있어요.",
+      "meaning": "冰箱里面有牛奶。",
+      "source": "原創日課 2026-12-03 / 3 · 拓展",
+      "lessonDate": "2026-12-03",
+      "chapter": "2026-12-03 日課"
+    },
+    {
+      "id": "lesson:2026-12-03:words:주다",
+      "type": "words",
+      "text": "주다",
+      "meaning": "给",
+      "source": "原創日課 2026-12-03 / 4 · 拓展",
+      "lessonDate": "2026-12-03",
+      "chapter": "2026-12-03 日課"
+    },
+    {
+      "id": "lesson:2026-12-03:sentences:저는 친구에게 책을 줬어요.",
+      "type": "sentences",
+      "text": "저는 친구에게 책을 줬어요.",
+      "meaning": "我给了朋友一本书。",
+      "source": "原創日課 2026-12-03 / 4 · 拓展",
+      "lessonDate": "2026-12-03",
+      "chapter": "2026-12-03 日課"
+    },
+    {
+      "id": "lesson:2026-12-03:words:크다",
+      "type": "words",
+      "text": "크다",
+      "meaning": "大",
+      "source": "原創日課 2026-12-03 / 5 · 拓展",
+      "lessonDate": "2026-12-03",
+      "chapter": "2026-12-03 日課"
+    },
+    {
+      "id": "lesson:2026-12-03:sentences:이 냉장고는 커요.",
+      "type": "sentences",
+      "text": "이 냉장고는 커요.",
+      "meaning": "这个冰箱很大。",
+      "source": "原創日課 2026-12-03 / 5 · 拓展",
+      "lessonDate": "2026-12-03",
+      "chapter": "2026-12-03 日課"
+    },
+    {
+      "id": "lesson:2026-12-03:words:좋다",
+      "type": "words",
+      "text": "좋다",
+      "meaning": "好",
+      "source": "原創日課 2026-12-03 / 6 · 拓展",
+      "lessonDate": "2026-12-03",
+      "chapter": "2026-12-03 日課"
+    },
+    {
+      "id": "lesson:2026-12-03:sentences:어제 날씨가 좋았어요.",
+      "type": "sentences",
+      "text": "어제 날씨가 좋았어요.",
+      "meaning": "昨天天气很好。",
+      "source": "原創日課 2026-12-03 / 6 · 拓展",
+      "lessonDate": "2026-12-03",
+      "chapter": "2026-12-03 日課"
+    },
+    {
+      "id": "lesson:2026-12-03:words:어제",
+      "type": "words",
+      "text": "어제",
+      "meaning": "昨天",
+      "source": "原創日課 2026-12-03 / 7 · 拓展",
+      "lessonDate": "2026-12-03",
+      "chapter": "2026-12-03 日課"
+    },
+    {
+      "id": "lesson:2026-12-03:sentences:저는 어제 도서관에서 공부했어요.",
+      "type": "sentences",
+      "text": "저는 어제 도서관에서 공부했어요.",
+      "meaning": "我昨天在图书馆学习了。",
+      "source": "原創日課 2026-12-03 / 7 · 拓展",
+      "lessonDate": "2026-12-03",
+      "chapter": "2026-12-03 日課"
+    },
+    {
+      "id": "lesson:2026-12-03:words:돌아가다",
+      "type": "words",
+      "text": "돌아가다",
+      "meaning": "回去",
+      "source": "原創日課 2026-12-03 / 8 · 複習",
+      "lessonDate": "2026-12-03",
+      "chapter": "2026-12-03 日課"
+    },
+    {
+      "id": "lesson:2026-12-03:sentences:저는 수업이 끝나고 집에 돌아갔어요.",
+      "type": "sentences",
+      "text": "저는 수업이 끝나고 집에 돌아갔어요.",
+      "meaning": "我下课后回家了。",
+      "source": "原創日課 2026-12-03 / 8 · 複習",
+      "lessonDate": "2026-12-03",
+      "chapter": "2026-12-03 日課"
+    },
+    {
+      "id": "lesson:2026-12-03:words:받다",
+      "type": "words",
+      "text": "받다",
+      "meaning": "收到；接受",
+      "source": "原創日課 2026-12-03 / 9 · 複習",
+      "lessonDate": "2026-12-03",
+      "chapter": "2026-12-03 日課"
+    },
+    {
+      "id": "lesson:2026-12-03:sentences:저는 친구에게서 파일을 받았어요.",
+      "type": "sentences",
+      "text": "저는 친구에게서 파일을 받았어요.",
+      "meaning": "我从朋友那里收到了文件。",
+      "source": "原創日課 2026-12-03 / 9 · 複習",
+      "lessonDate": "2026-12-03",
+      "chapter": "2026-12-03 日課"
+    },
+    {
+      "id": "lesson:2026-12-03:words:앞",
+      "type": "words",
+      "text": "앞",
+      "meaning": "前面",
+      "source": "原創日課 2026-12-03 / 10 · 複習",
+      "lessonDate": "2026-12-03",
+      "chapter": "2026-12-03 日課"
+    },
+    {
+      "id": "lesson:2026-12-03:sentences:저는 학교 앞에서 친구를 기다렸어요.",
+      "type": "sentences",
+      "text": "저는 학교 앞에서 친구를 기다렸어요.",
+      "meaning": "我在学校前面等了朋友。",
+      "source": "原創日課 2026-12-03 / 10 · 複習",
+      "lessonDate": "2026-12-03",
+      "chapter": "2026-12-03 日課"
+    },
+    {
+      "id": "lesson:2026-12-04:words:극장",
+      "type": "words",
+      "text": "극장",
+      "meaning": "电影院；剧场",
+      "source": "原創日課 2026-12-04 / 1 · 拓展",
+      "lessonDate": "2026-12-04",
+      "chapter": "2026-12-04 日課"
+    },
+    {
+      "id": "lesson:2026-12-04:sentences:친구와 극장에 갔어요.",
+      "type": "sentences",
+      "text": "친구와 극장에 갔어요.",
+      "meaning": "我和朋友去了电影院。",
+      "source": "原創日課 2026-12-04 / 1 · 拓展",
+      "lessonDate": "2026-12-04",
+      "chapter": "2026-12-04 日課"
+    },
+    {
+      "id": "lesson:2026-12-04:words:혼자",
+      "type": "words",
+      "text": "혼자",
+      "meaning": "独自；一个人",
+      "source": "原創日課 2026-12-04 / 2 · 拓展",
+      "lessonDate": "2026-12-04",
+      "chapter": "2026-12-04 日課"
+    },
+    {
+      "id": "lesson:2026-12-04:sentences:오늘은 혼자 점심을 먹어요.",
+      "type": "sentences",
+      "text": "오늘은 혼자 점심을 먹어요.",
+      "meaning": "今天我一个人吃午饭。",
+      "source": "原創日課 2026-12-04 / 2 · 拓展",
+      "lessonDate": "2026-12-04",
+      "chapter": "2026-12-04 日課"
+    },
+    {
+      "id": "lesson:2026-12-04:words:영화",
+      "type": "words",
+      "text": "영화",
+      "meaning": "电影",
+      "source": "原創日課 2026-12-04 / 3 · 拓展",
+      "lessonDate": "2026-12-04",
+      "chapter": "2026-12-04 日課"
+    },
+    {
+      "id": "lesson:2026-12-04:sentences:주말에 가족과 영화를 봤어요.",
+      "type": "sentences",
+      "text": "주말에 가족과 영화를 봤어요.",
+      "meaning": "我周末和家人看了电影。",
+      "source": "原創日課 2026-12-04 / 3 · 拓展",
+      "lessonDate": "2026-12-04",
+      "chapter": "2026-12-04 日課"
+    },
+    {
+      "id": "lesson:2026-12-04:words:보다",
+      "type": "words",
+      "text": "보다",
+      "meaning": "看",
+      "source": "原創日課 2026-12-04 / 4 · 拓展",
+      "lessonDate": "2026-12-04",
+      "chapter": "2026-12-04 日課"
+    },
+    {
+      "id": "lesson:2026-12-04:sentences:여기에서 영화를 볼 수 있어요.",
+      "type": "sentences",
+      "text": "여기에서 영화를 볼 수 있어요.",
+      "meaning": "在这里可以看电影。",
+      "source": "原創日課 2026-12-04 / 4 · 拓展",
+      "lessonDate": "2026-12-04",
+      "chapter": "2026-12-04 日課"
+    },
+    {
+      "id": "lesson:2026-12-04:words:눕다",
+      "type": "words",
+      "text": "눕다",
+      "meaning": "躺下",
+      "source": "原創日課 2026-12-04 / 5 · 拓展",
+      "lessonDate": "2026-12-04",
+      "chapter": "2026-12-04 日課"
+    },
+    {
+      "id": "lesson:2026-12-04:sentences:침대에 누워서 책을 읽어요.",
+      "type": "sentences",
+      "text": "침대에 누워서 책을 읽어요.",
+      "meaning": "我躺在床上看书。",
+      "source": "原創日課 2026-12-04 / 5 · 拓展",
+      "lessonDate": "2026-12-04",
+      "chapter": "2026-12-04 日課"
+    },
+    {
+      "id": "lesson:2026-12-04:words:편하다",
+      "type": "words",
+      "text": "편하다",
+      "meaning": "舒适；方便",
+      "source": "原創日課 2026-12-04 / 6 · 拓展",
+      "lessonDate": "2026-12-04",
+      "chapter": "2026-12-04 日課"
+    },
+    {
+      "id": "lesson:2026-12-04:sentences:이 의자는 편해요.",
+      "type": "sentences",
+      "text": "이 의자는 편해요.",
+      "meaning": "这把椅子很舒服。",
+      "source": "原創日課 2026-12-04 / 6 · 拓展",
+      "lessonDate": "2026-12-04",
+      "chapter": "2026-12-04 日課"
+    },
+    {
+      "id": "lesson:2026-12-04:words:좋아하다",
+      "type": "words",
+      "text": "좋아하다",
+      "meaning": "喜欢",
+      "source": "原創日課 2026-12-04 / 7 · 拓展",
+      "lessonDate": "2026-12-04",
+      "chapter": "2026-12-04 日課"
+    },
+    {
+      "id": "lesson:2026-12-04:sentences:저는 조용한 영화를 좋아해요.",
+      "type": "sentences",
+      "text": "저는 조용한 영화를 좋아해요.",
+      "meaning": "我喜欢安静的电影。",
+      "source": "原創日課 2026-12-04 / 7 · 拓展",
+      "lessonDate": "2026-12-04",
+      "chapter": "2026-12-04 日課"
+    },
+    {
+      "id": "lesson:2026-12-04:words:싶다",
+      "type": "words",
+      "text": "싶다",
+      "meaning": "想……",
+      "source": "原創日課 2026-12-04 / 8 · 複習",
+      "lessonDate": "2026-12-04",
+      "chapter": "2026-12-04 日課"
+    },
+    {
+      "id": "lesson:2026-12-04:sentences:오늘은 일찍 쉬고 싶어요.",
+      "type": "sentences",
+      "text": "오늘은 일찍 쉬고 싶어요.",
+      "meaning": "今天我想早点休息。",
+      "source": "原創日課 2026-12-04 / 8 · 複習",
+      "lessonDate": "2026-12-04",
+      "chapter": "2026-12-04 日課"
+    },
+    {
+      "id": "lesson:2026-12-04:words:시간",
+      "type": "words",
+      "text": "시간",
+      "meaning": "时间；小时",
+      "source": "原創日課 2026-12-04 / 9 · 複習",
+      "lessonDate": "2026-12-04",
+      "chapter": "2026-12-04 日課"
+    },
+    {
+      "id": "lesson:2026-12-04:sentences:시간이 있어서 공원에 가요.",
+      "type": "sentences",
+      "text": "시간이 있어서 공원에 가요.",
+      "meaning": "我有时间，所以去公园。",
+      "source": "原創日課 2026-12-04 / 9 · 複習",
+      "lessonDate": "2026-12-04",
+      "chapter": "2026-12-04 日課"
+    },
+    {
+      "id": "lesson:2026-12-04:words:쉬다",
+      "type": "words",
+      "text": "쉬다",
+      "meaning": "休息",
+      "source": "原創日課 2026-12-04 / 10 · 複習",
+      "lessonDate": "2026-12-04",
+      "chapter": "2026-12-04 日課"
+    },
+    {
+      "id": "lesson:2026-12-04:sentences:저는 잠깐 쉬고 다시 공부해요.",
+      "type": "sentences",
+      "text": "저는 잠깐 쉬고 다시 공부해요.",
+      "meaning": "我稍微休息一下，再继续学习。",
+      "source": "原創日課 2026-12-04 / 10 · 複習",
+      "lessonDate": "2026-12-04",
+      "chapter": "2026-12-04 日課"
+    },
+    {
+      "id": "lesson:2026-12-13:words:커피",
+      "type": "words",
+      "text": "커피",
+      "meaning": "咖啡",
+      "source": "原創日課 2026-12-13 / 1 · 拓展",
+      "lessonDate": "2026-12-13",
+      "chapter": "2026-12-13 日課"
+    },
+    {
+      "id": "lesson:2026-12-13:sentences:지현 씨에게 커피를 사 주었어요.",
+      "type": "sentences",
+      "text": "지현 씨에게 커피를 사 주었어요.",
+      "meaning": "我给智贤买了咖啡。",
+      "source": "原創日課 2026-12-13 / 1 · 拓展",
+      "lessonDate": "2026-12-13",
+      "chapter": "2026-12-13 日課"
+    },
+    {
+      "id": "lesson:2026-12-13:words:도와주다",
+      "type": "words",
+      "text": "도와주다",
+      "meaning": "帮助；帮忙",
+      "source": "原創日課 2026-12-13 / 2 · 拓展",
+      "lessonDate": "2026-12-13",
+      "chapter": "2026-12-13 日課"
+    },
+    {
+      "id": "lesson:2026-12-13:sentences:친구가 저를 도와주었어요.",
+      "type": "sentences",
+      "text": "친구가 저를 도와주었어요.",
+      "meaning": "朋友帮了我。",
+      "source": "原創日課 2026-12-13 / 2 · 拓展",
+      "lessonDate": "2026-12-13",
+      "chapter": "2026-12-13 日課"
+    },
+    {
+      "id": "lesson:2026-12-13:words:고맙다",
+      "type": "words",
+      "text": "고맙다",
+      "meaning": "感谢；感激",
+      "source": "原創日課 2026-12-13 / 3 · 拓展",
+      "lessonDate": "2026-12-13",
+      "chapter": "2026-12-13 日課"
+    },
+    {
+      "id": "lesson:2026-12-13:sentences:도와주어서 정말 고마웠어요.",
+      "type": "sentences",
+      "text": "도와주어서 정말 고마웠어요.",
+      "meaning": "谢谢你帮我，当时真的很感激。",
+      "source": "原創日課 2026-12-13 / 3 · 拓展",
+      "lessonDate": "2026-12-13",
+      "chapter": "2026-12-13 日課"
+    },
+    {
+      "id": "lesson:2026-12-13:words:가수",
+      "type": "words",
+      "text": "가수",
+      "meaning": "歌手",
+      "source": "原創日課 2026-12-13 / 4 · 拓展",
+      "lessonDate": "2026-12-13",
+      "chapter": "2026-12-13 日課"
+    },
+    {
+      "id": "lesson:2026-12-13:sentences:저는 좋아하는 가수의 노래를 들어요.",
+      "type": "sentences",
+      "text": "저는 좋아하는 가수의 노래를 들어요.",
+      "meaning": "我听我喜欢的歌手的歌。",
+      "source": "原創日課 2026-12-13 / 4 · 拓展",
+      "lessonDate": "2026-12-13",
+      "chapter": "2026-12-13 日課"
+    },
+    {
+      "id": "lesson:2026-12-13:words:공연",
+      "type": "words",
+      "text": "공연",
+      "meaning": "演出；公演",
+      "source": "原創日課 2026-12-13 / 5 · 拓展",
+      "lessonDate": "2026-12-13",
+      "chapter": "2026-12-13 日課"
+    },
+    {
+      "id": "lesson:2026-12-13:sentences:이번 주말에 가수의 공연이 있어요.",
+      "type": "sentences",
+      "text": "이번 주말에 가수의 공연이 있어요.",
+      "meaning": "这个周末有歌手的演出。",
+      "source": "原創日課 2026-12-13 / 5 · 拓展",
+      "lessonDate": "2026-12-13",
+      "chapter": "2026-12-13 日課"
+    },
+    {
+      "id": "lesson:2026-12-13:words:표",
+      "type": "words",
+      "text": "표",
+      "meaning": "票；门票／车票",
+      "source": "原創日課 2026-12-13 / 6 · 拓展",
+      "lessonDate": "2026-12-13",
+      "chapter": "2026-12-13 日課"
+    },
+    {
+      "id": "lesson:2026-12-13:sentences:저는 어제 공연 표를 샀어요.",
+      "type": "sentences",
+      "text": "저는 어제 공연 표를 샀어요.",
+      "meaning": "我昨天买了演出票。",
+      "source": "原創日課 2026-12-13 / 6 · 拓展",
+      "lessonDate": "2026-12-13",
+      "chapter": "2026-12-13 日課"
+    },
+    {
+      "id": "lesson:2026-12-13:words:미리",
+      "type": "words",
+      "text": "미리",
+      "meaning": "提前；预先",
+      "source": "原創日課 2026-12-13 / 7 · 拓展",
+      "lessonDate": "2026-12-13",
+      "chapter": "2026-12-13 日課"
+    },
+    {
+      "id": "lesson:2026-12-13:sentences:시험 전에 단어를 미리 복습했어요.",
+      "type": "sentences",
+      "text": "시험 전에 단어를 미리 복습했어요.",
+      "meaning": "我在考试前提前复习了单词。",
+      "source": "原創日課 2026-12-13 / 7 · 拓展",
+      "lessonDate": "2026-12-13",
+      "chapter": "2026-12-13 日課"
+    },
+    {
+      "id": "lesson:2026-12-13:words:보내다",
+      "type": "words",
+      "text": "보내다",
+      "meaning": "发送；寄送",
+      "source": "原創日課 2026-12-13 / 8 · 複習",
+      "lessonDate": "2026-12-13",
+      "chapter": "2026-12-13 日課"
+    },
+    {
+      "id": "lesson:2026-12-13:sentences:어제 친구에게 자료를 보냈어요.",
+      "type": "sentences",
+      "text": "어제 친구에게 자료를 보냈어요.",
+      "meaning": "我昨天把资料发给朋友了。",
+      "source": "原創日課 2026-12-13 / 8 · 複習",
+      "lessonDate": "2026-12-13",
+      "chapter": "2026-12-13 日課"
+    },
+    {
+      "id": "lesson:2026-12-13:words:받다",
+      "type": "words",
+      "text": "받다",
+      "meaning": "收到；接收",
+      "source": "原創日課 2026-12-13 / 9 · 複習",
+      "lessonDate": "2026-12-13",
+      "chapter": "2026-12-13 日課"
+    },
+    {
+      "id": "lesson:2026-12-13:sentences:저는 선생님께 이메일을 받았어요.",
+      "type": "sentences",
+      "text": "저는 선생님께 이메일을 받았어요.",
+      "meaning": "我从老师那里收到了电子邮件。",
+      "source": "原創日課 2026-12-13 / 9 · 複習",
+      "lessonDate": "2026-12-13",
+      "chapter": "2026-12-13 日課"
+    },
+    {
+      "id": "lesson:2026-12-13:words:이메일",
+      "type": "words",
+      "text": "이메일",
+      "meaning": "电子邮件",
+      "source": "原創日課 2026-12-13 / 10 · 複習",
+      "lessonDate": "2026-12-13",
+      "chapter": "2026-12-13 日課"
+    },
+    {
+      "id": "lesson:2026-12-13:sentences:저는 아침에 이메일을 다시 확인했어요.",
+      "type": "sentences",
+      "text": "저는 아침에 이메일을 다시 확인했어요.",
+      "meaning": "我早上又确认了一遍电子邮件。",
+      "source": "原創日課 2026-12-13 / 10 · 複習",
+      "lessonDate": "2026-12-13",
+      "chapter": "2026-12-13 日課"
+    },
+    {
+      "id": "lesson:2026-12-14:words:그림",
+      "type": "words",
+      "text": "그림",
+      "meaning": "画；图画",
+      "source": "原創日課 2026-12-14 / 1 · 拓展",
+      "lessonDate": "2026-12-14",
+      "chapter": "2026-12-14 日課"
+    },
+    {
+      "id": "lesson:2026-12-14:sentences:동생이 공책에 그림을 그려요.",
+      "type": "sentences",
+      "text": "동생이 공책에 그림을 그려요.",
+      "meaning": "弟弟（或妹妹）在笔记本上画画。",
+      "source": "原創日課 2026-12-14 / 1 · 拓展",
+      "lessonDate": "2026-12-14",
+      "chapter": "2026-12-14 日課"
+    },
+    {
+      "id": "lesson:2026-12-14:words:그리다",
+      "type": "words",
+      "text": "그리다",
+      "meaning": "画；绘制",
+      "source": "原創日課 2026-12-14 / 2 · 拓展",
+      "lessonDate": "2026-12-14",
+      "chapter": "2026-12-14 日課"
+    },
+    {
+      "id": "lesson:2026-12-14:sentences:저는 종이컵에 꽃을 그렸어요.",
+      "type": "sentences",
+      "text": "저는 종이컵에 꽃을 그렸어요.",
+      "meaning": "我在纸杯上画了花。",
+      "source": "原創日課 2026-12-14 / 2 · 拓展",
+      "lessonDate": "2026-12-14",
+      "chapter": "2026-12-14 日課"
+    },
+    {
+      "id": "lesson:2026-12-14:words:선물하다",
+      "type": "words",
+      "text": "선물하다",
+      "meaning": "赠送；送礼物",
+      "source": "原創日課 2026-12-14 / 3 · 拓展",
+      "lessonDate": "2026-12-14",
+      "chapter": "2026-12-14 日課"
+    },
+    {
+      "id": "lesson:2026-12-14:sentences:친구에게 작은 선물을 선물했어요.",
+      "type": "sentences",
+      "text": "친구에게 작은 선물을 선물했어요.",
+      "meaning": "我送给了朋友一件小礼物。",
+      "source": "原創日課 2026-12-14 / 3 · 拓展",
+      "lessonDate": "2026-12-14",
+      "chapter": "2026-12-14 日課"
+    },
+    {
+      "id": "lesson:2026-12-14:words:종이컵",
+      "type": "words",
+      "text": "종이컵",
+      "meaning": "纸杯",
+      "source": "原創日課 2026-12-14 / 4 · 拓展",
+      "lessonDate": "2026-12-14",
+      "chapter": "2026-12-14 日課"
+    },
+    {
+      "id": "lesson:2026-12-14:sentences:책상 위에 종이컵이 두 개 있어요.",
+      "type": "sentences",
+      "text": "책상 위에 종이컵이 두 개 있어요.",
+      "meaning": "书桌上有两个纸杯。",
+      "source": "原創日課 2026-12-14 / 4 · 拓展",
+      "lessonDate": "2026-12-14",
+      "chapter": "2026-12-14 日課"
+    },
+    {
+      "id": "lesson:2026-12-14:words:세상",
+      "type": "words",
+      "text": "세상",
+      "meaning": "世界；世上",
+      "source": "原創日課 2026-12-14 / 5 · 拓展",
+      "lessonDate": "2026-12-14",
+      "chapter": "2026-12-14 日課"
+    },
+    {
+      "id": "lesson:2026-12-14:sentences:이 그림은 세상에 하나만 있어요.",
+      "type": "sentences",
+      "text": "이 그림은 세상에 하나만 있어요.",
+      "meaning": "这幅画在世上只有一幅。",
+      "source": "原創日課 2026-12-14 / 5 · 拓展",
+      "lessonDate": "2026-12-14",
+      "chapter": "2026-12-14 日課"
+    },
+    {
+      "id": "lesson:2026-12-14:words:예쁘다",
+      "type": "words",
+      "text": "예쁘다",
+      "meaning": "漂亮；好看",
+      "source": "原創日課 2026-12-14 / 6 · 拓展",
+      "lessonDate": "2026-12-14",
+      "chapter": "2026-12-14 日課"
+    },
+    {
+      "id": "lesson:2026-12-14:sentences:친구가 만든 컵이 참 예뻐요.",
+      "type": "sentences",
+      "text": "친구가 만든 컵이 참 예뻐요.",
+      "meaning": "朋友做的杯子真漂亮。",
+      "source": "原創日課 2026-12-14 / 6 · 拓展",
+      "lessonDate": "2026-12-14",
+      "chapter": "2026-12-14 日課"
+    },
+    {
+      "id": "lesson:2026-12-14:words:만들다",
+      "type": "words",
+      "text": "만들다",
+      "meaning": "制作；做；制造",
+      "source": "原創日課 2026-12-14 / 7 · 拓展",
+      "lessonDate": "2026-12-14",
+      "chapter": "2026-12-14 日課"
+    },
+    {
+      "id": "lesson:2026-12-14:sentences:어제 집에서 음식을 직접 만들었어요.",
+      "type": "sentences",
+      "text": "어제 집에서 음식을 직접 만들었어요.",
+      "meaning": "昨天我在家亲手做了食物。",
+      "source": "原創日課 2026-12-14 / 7 · 拓展",
+      "lessonDate": "2026-12-14",
+      "chapter": "2026-12-14 日課"
+    },
+    {
+      "id": "lesson:2026-12-14:words:선생님",
+      "type": "words",
+      "text": "선생님",
+      "meaning": "老师；先生",
+      "source": "原創日課 2026-12-14 / 8 · 複習",
+      "lessonDate": "2026-12-14",
+      "chapter": "2026-12-14 日課"
+    },
+    {
+      "id": "lesson:2026-12-14:sentences:저는 선생님께 예쁜 카드를 드렸어요.",
+      "type": "sentences",
+      "text": "저는 선생님께 예쁜 카드를 드렸어요.",
+      "meaning": "我送给了老师一张漂亮的卡片。",
+      "source": "原創日課 2026-12-14 / 8 · 複習",
+      "lessonDate": "2026-12-14",
+      "chapter": "2026-12-14 日課"
+    },
+    {
+      "id": "lesson:2026-12-14:words:숙제",
+      "type": "words",
+      "text": "숙제",
+      "meaning": "作业；课后作业",
+      "source": "原創日課 2026-12-14 / 9 · 複習",
+      "lessonDate": "2026-12-14",
+      "chapter": "2026-12-14 日課"
+    },
+    {
+      "id": "lesson:2026-12-14:sentences:저는 저녁 전에 숙제를 다 했어요.",
+      "type": "sentences",
+      "text": "저는 저녁 전에 숙제를 다 했어요.",
+      "meaning": "我在晚饭前把作业全做完了。",
+      "source": "原創日課 2026-12-14 / 9 · 複習",
+      "lessonDate": "2026-12-14",
+      "chapter": "2026-12-14 日課"
+    },
+    {
+      "id": "lesson:2026-12-14:words:공부하다",
+      "type": "words",
+      "text": "공부하다",
+      "meaning": "学习；用功读书",
+      "source": "原創日課 2026-12-14 / 10 · 複習",
+      "lessonDate": "2026-12-14",
+      "chapter": "2026-12-14 日課"
+    },
+    {
+      "id": "lesson:2026-12-14:sentences:도서관에서 한국어를 공부하고 집에 갔어요.",
+      "type": "sentences",
+      "text": "도서관에서 한국어를 공부하고 집에 갔어요.",
+      "meaning": "我在图书馆学完韩语后回家了。",
+      "source": "原創日課 2026-12-14 / 10 · 複習",
+      "lessonDate": "2026-12-14",
+      "chapter": "2026-12-14 日課"
+    },
+    {
+      "id": "lesson:2026-12-15:words:미래",
+      "type": "words",
+      "text": "미래",
+      "meaning": "未来；将来",
+      "source": "原創日課 2026-12-15 / 1 · 拓展",
+      "lessonDate": "2026-12-15",
+      "chapter": "2026-12-15 日課"
+    },
+    {
+      "id": "lesson:2026-12-15:sentences:미래에는 집에서 일하는 사람이 많을 거예요.",
+      "type": "sentences",
+      "text": "미래에는 집에서 일하는 사람이 많을 거예요.",
+      "meaning": "未来在家工作的人会很多。",
+      "source": "原創日課 2026-12-15 / 1 · 拓展",
+      "lessonDate": "2026-12-15",
+      "chapter": "2026-12-15 日課"
+    },
+    {
+      "id": "lesson:2026-12-15:words:하늘",
+      "type": "words",
+      "text": "하늘",
+      "meaning": "天空；空中",
+      "source": "原創日課 2026-12-15 / 2 · 拓展",
+      "lessonDate": "2026-12-15",
+      "chapter": "2026-12-15 日課"
+    },
+    {
+      "id": "lesson:2026-12-15:sentences:맑은 날에는 파란 하늘을 볼 수 있어요.",
+      "type": "sentences",
+      "text": "맑은 날에는 파란 하늘을 볼 수 있어요.",
+      "meaning": "晴天可以看到蓝色的天空。",
+      "source": "原創日課 2026-12-15 / 2 · 拓展",
+      "lessonDate": "2026-12-15",
+      "chapter": "2026-12-15 日課"
+    },
+    {
+      "id": "lesson:2026-12-15:words:자동차",
+      "type": "words",
+      "text": "자동차",
+      "meaning": "汽车",
+      "source": "原創日課 2026-12-15 / 3 · 拓展",
+      "lessonDate": "2026-12-15",
+      "chapter": "2026-12-15 日課"
+    },
+    {
+      "id": "lesson:2026-12-15:sentences:아버지는 매일 자동차로 회사에 가요.",
+      "type": "sentences",
+      "text": "아버지는 매일 자동차로 회사에 가요.",
+      "meaning": "爸爸每天开车去公司。",
+      "source": "原創日課 2026-12-15 / 3 · 拓展",
+      "lessonDate": "2026-12-15",
+      "chapter": "2026-12-15 日課"
+    },
+    {
+      "id": "lesson:2026-12-15:words:다니다",
+      "type": "words",
+      "text": "다니다",
+      "meaning": "来往；穿行；上学／上班",
+      "source": "原創日課 2026-12-15 / 4 · 拓展",
+      "lessonDate": "2026-12-15",
+      "chapter": "2026-12-15 日課"
+    },
+    {
+      "id": "lesson:2026-12-15:sentences:동생은 서울에 있는 학교에 다녀요.",
+      "type": "sentences",
+      "text": "동생은 서울에 있는 학교에 다녀요.",
+      "meaning": "弟弟（或妹妹）在首尔的学校上学。",
+      "source": "原創日課 2026-12-15 / 4 · 拓展",
+      "lessonDate": "2026-12-15",
+      "chapter": "2026-12-15 日課"
+    },
+    {
+      "id": "lesson:2026-12-15:words:만나다",
+      "type": "words",
+      "text": "만나다",
+      "meaning": "见面；遇到",
+      "source": "原創日課 2026-12-15 / 5 · 拓展",
+      "lessonDate": "2026-12-15",
+      "chapter": "2026-12-15 日課"
+    },
+    {
+      "id": "lesson:2026-12-15:sentences:이번 주 금요일에 친구를 만날 거예요.",
+      "type": "sentences",
+      "text": "이번 주 금요일에 친구를 만날 거예요.",
+      "meaning": "这周五我打算和朋友见面。",
+      "source": "原創日課 2026-12-15 / 5 · 拓展",
+      "lessonDate": "2026-12-15",
+      "chapter": "2026-12-15 日課"
+    },
+    {
+      "id": "lesson:2026-12-15:words:직업",
+      "type": "words",
+      "text": "직업",
+      "meaning": "职业；工作",
+      "source": "原創日課 2026-12-15 / 6 · 拓展",
+      "lessonDate": "2026-12-15",
+      "chapter": "2026-12-15 日課"
+    },
+    {
+      "id": "lesson:2026-12-15:sentences:저는 비행기를 만드는 직업을 갖고 싶어요.",
+      "type": "sentences",
+      "text": "저는 비행기를 만드는 직업을 갖고 싶어요.",
+      "meaning": "我想拥有一份制造飞机的职业。",
+      "source": "原創日課 2026-12-15 / 6 · 拓展",
+      "lessonDate": "2026-12-15",
+      "chapter": "2026-12-15 日課"
+    },
+    {
+      "id": "lesson:2026-12-15:words:앞으로",
+      "type": "words",
+      "text": "앞으로",
+      "meaning": "今后；以后；向前",
+      "source": "原創日課 2026-12-15 / 7 · 拓展",
+      "lessonDate": "2026-12-15",
+      "chapter": "2026-12-15 日課"
+    },
+    {
+      "id": "lesson:2026-12-15:sentences:앞으로는 매일 한국어를 조금씩 쓸 거예요.",
+      "type": "sentences",
+      "text": "앞으로는 매일 한국어를 조금씩 쓸 거예요.",
+      "meaning": "今后我每天都会写一点韩语。",
+      "source": "原創日課 2026-12-15 / 7 · 拓展",
+      "lessonDate": "2026-12-15",
+      "chapter": "2026-12-15 日課"
+    },
+    {
+      "id": "lesson:2026-12-15:words:필요하다",
+      "type": "words",
+      "text": "필요하다",
+      "meaning": "需要；有必要",
+      "source": "原創日課 2026-12-15 / 8 · 複習",
+      "lessonDate": "2026-12-15",
+      "chapter": "2026-12-15 日課"
+    },
+    {
+      "id": "lesson:2026-12-15:sentences:새 일을 시작하려면 많은 준비가 필요해요.",
+      "type": "sentences",
+      "text": "새 일을 시작하려면 많은 준비가 필요해요.",
+      "meaning": "要开始新工作的话，需要很多准备。",
+      "source": "原創日課 2026-12-15 / 8 · 複習",
+      "lessonDate": "2026-12-15",
+      "chapter": "2026-12-15 日課"
+    },
+    {
+      "id": "lesson:2026-12-15:words:보내다",
+      "type": "words",
+      "text": "보내다",
+      "meaning": "发送；寄送；度过（时间）",
+      "source": "原創日課 2026-12-15 / 9 · 複習",
+      "lessonDate": "2026-12-15",
+      "chapter": "2026-12-15 日課"
+    },
+    {
+      "id": "lesson:2026-12-15:sentences:오늘 오후에 친구에게 사진을 보낼 거예요.",
+      "type": "sentences",
+      "text": "오늘 오후에 친구에게 사진을 보낼 거예요.",
+      "meaning": "今天下午我要把照片发给朋友。",
+      "source": "原創日課 2026-12-15 / 9 · 複習",
+      "lessonDate": "2026-12-15",
+      "chapter": "2026-12-15 日課"
+    },
+    {
+      "id": "lesson:2026-12-15:words:연습",
+      "type": "words",
+      "text": "연습",
+      "meaning": "练习；训练",
+      "source": "原創日課 2026-12-15 / 10 · 複習",
+      "lessonDate": "2026-12-15",
+      "chapter": "2026-12-15 日課"
+    },
+    {
+      "id": "lesson:2026-12-15:sentences:발음이 좋아지려면 매일 말하기 연습을 해야 해요.",
+      "type": "sentences",
+      "text": "발음이 좋아지려면 매일 말하기 연습을 해야 해요.",
+      "meaning": "想让发音变好，每天都必须做口语练习。",
+      "source": "原創日課 2026-12-15 / 10 · 複習",
+      "lessonDate": "2026-12-15",
+      "chapter": "2026-12-15 日課"
     }
   ],
-  "sourceHash": "9319949b0e01db0a9e62f901ea2dbf67c855ec481bf3ab08765ba0f9ca866923"
+  "sourceHash": "07f4f4dd1db784d0ee1ad4393e5a19f805e09999fbea948c91008f9b213c5748"
 }
