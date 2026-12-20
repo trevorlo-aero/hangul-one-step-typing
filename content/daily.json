@@ -2,9 +2,9 @@
   "kind": "hangul-content-pack",
   "schemaVersion": 1,
   "packId": "daily-lessons",
-  "revision": 5,
+  "revision": 6,
   "title": "每日詞句",
-  "publishedAt": "2026-12-15T08:07:10.185Z",
+  "publishedAt": "2026-12-20T15:46:03.641Z",
   "items": [
     {
       "id": "lesson:2026-11-11:words:일정",
@@ -3605,7 +3605,637 @@
       "source": "原創日課 2026-12-15 / 10 · 複習",
       "lessonDate": "2026-12-15",
       "chapter": "2026-12-15 日課"
+    },
+    {
+      "id": "lesson:2026-12-16:words:일어나다",
+      "type": "words",
+      "text": "일어나다",
+      "meaning": "起床；起来；发生",
+      "source": "原創日課 2026-12-16 / 1 · 拓展",
+      "lessonDate": "2026-12-16",
+      "chapter": "2026-12-16 日課"
+    },
+    {
+      "id": "lesson:2026-12-16:sentences:저는 매일 아침 일곱 시에 일어나요.",
+      "type": "sentences",
+      "text": "저는 매일 아침 일곱 시에 일어나요.",
+      "meaning": "我每天早上七点起床。",
+      "source": "原創日課 2026-12-16 / 1 · 拓展",
+      "lessonDate": "2026-12-16",
+      "chapter": "2026-12-16 日課"
+    },
+    {
+      "id": "lesson:2026-12-16:words:즐겁다",
+      "type": "words",
+      "text": "즐겁다",
+      "meaning": "愉快；开心",
+      "source": "原創日課 2026-12-16 / 2 · 拓展",
+      "lessonDate": "2026-12-16",
+      "chapter": "2026-12-16 日課"
+    },
+    {
+      "id": "lesson:2026-12-16:sentences:친구와 같이 운동하면 정말 즐거워요.",
+      "type": "sentences",
+      "text": "친구와 같이 운동하면 정말 즐거워요.",
+      "meaning": "和朋友一起运动的话，真的很开心。",
+      "source": "原創日課 2026-12-16 / 2 · 拓展",
+      "lessonDate": "2026-12-16",
+      "chapter": "2026-12-16 日課"
+    },
+    {
+      "id": "lesson:2026-12-16:words:힘들다",
+      "type": "words",
+      "text": "힘들다",
+      "meaning": "辛苦；吃力；困难",
+      "source": "原創日課 2026-12-16 / 3 · 拓展",
+      "lessonDate": "2026-12-16",
+      "chapter": "2026-12-16 日課"
+    },
+    {
+      "id": "lesson:2026-12-16:sentences:아침에 일찍 일어나는 것이 힘들어요.",
+      "type": "sentences",
+      "text": "아침에 일찍 일어나는 것이 힘들어요.",
+      "meaning": "早上早起这件事很吃力。",
+      "source": "原創日課 2026-12-16 / 3 · 拓展",
+      "lessonDate": "2026-12-16",
+      "chapter": "2026-12-16 日課"
+    },
+    {
+      "id": "lesson:2026-12-16:words:가끔",
+      "type": "words",
+      "text": "가끔",
+      "meaning": "有时；偶尔",
+      "source": "原創日課 2026-12-16 / 4 · 拓展",
+      "lessonDate": "2026-12-16",
+      "chapter": "2026-12-16 日課"
+    },
+    {
+      "id": "lesson:2026-12-16:sentences:주말에는 가끔 집에서 혼자 쉬어요.",
+      "type": "sentences",
+      "text": "주말에는 가끔 집에서 혼자 쉬어요.",
+      "meaning": "周末有时一个人在家休息。",
+      "source": "原創日課 2026-12-16 / 4 · 拓展",
+      "lessonDate": "2026-12-16",
+      "chapter": "2026-12-16 日課"
+    },
+    {
+      "id": "lesson:2026-12-16:words:같이",
+      "type": "words",
+      "text": "같이",
+      "meaning": "一起；共同",
+      "source": "原創日課 2026-12-16 / 5 · 拓展",
+      "lessonDate": "2026-12-16",
+      "chapter": "2026-12-16 日課"
+    },
+    {
+      "id": "lesson:2026-12-16:sentences:다음 주부터 친구와 같이 공부하기로 했어요.",
+      "type": "sentences",
+      "text": "다음 주부터 친구와 같이 공부하기로 했어요.",
+      "meaning": "我决定从下周开始和朋友一起学习。",
+      "source": "原創日課 2026-12-16 / 5 · 拓展",
+      "lessonDate": "2026-12-16",
+      "chapter": "2026-12-16 日課"
+    },
+    {
+      "id": "lesson:2026-12-16:words:일찍",
+      "type": "words",
+      "text": "일찍",
+      "meaning": "早；早早地",
+      "source": "原創日課 2026-12-16 / 6 · 拓展",
+      "lessonDate": "2026-12-16",
+      "chapter": "2026-12-16 日課"
+    },
+    {
+      "id": "lesson:2026-12-16:sentences:내일은 시험이 있어서 일찍 자야 해요.",
+      "type": "sentences",
+      "text": "내일은 시험이 있어서 일찍 자야 해요.",
+      "meaning": "明天有考试，所以必须早睡。",
+      "source": "原創日課 2026-12-16 / 6 · 拓展",
+      "lessonDate": "2026-12-16",
+      "chapter": "2026-12-16 日課"
+    },
+    {
+      "id": "lesson:2026-12-16:words:늦게",
+      "type": "words",
+      "text": "늦게",
+      "meaning": "晚；迟（副词形）",
+      "source": "原創日課 2026-12-16 / 7 · 拓展",
+      "lessonDate": "2026-12-16",
+      "chapter": "2026-12-16 日課"
+    },
+    {
+      "id": "lesson:2026-12-16:sentences:어제 밤에 늦게 집에 돌아갔어요.",
+      "type": "sentences",
+      "text": "어제 밤에 늦게 집에 돌아갔어요.",
+      "meaning": "昨天晚上很晚才回家。",
+      "source": "原創日課 2026-12-16 / 7 · 拓展",
+      "lessonDate": "2026-12-16",
+      "chapter": "2026-12-16 日課"
+    },
+    {
+      "id": "lesson:2026-12-16:words:약속",
+      "type": "words",
+      "text": "약속",
+      "meaning": "约定；约会；承诺",
+      "source": "原創日課 2026-12-16 / 8 · 複習",
+      "lessonDate": "2026-12-16",
+      "chapter": "2026-12-16 日課"
+    },
+    {
+      "id": "lesson:2026-12-16:sentences:저는 친구와 저녁에 운동할 약속을 했어요.",
+      "type": "sentences",
+      "text": "저는 친구와 저녁에 운동할 약속을 했어요.",
+      "meaning": "我和朋友约好了晚上去运动。",
+      "source": "原創日課 2026-12-16 / 8 · 複習",
+      "lessonDate": "2026-12-16",
+      "chapter": "2026-12-16 日課"
+    },
+    {
+      "id": "lesson:2026-12-16:words:기다리다",
+      "type": "words",
+      "text": "기다리다",
+      "meaning": "等；等待",
+      "source": "原創日課 2026-12-16 / 9 · 複習",
+      "lessonDate": "2026-12-16",
+      "chapter": "2026-12-16 日課"
+    },
+    {
+      "id": "lesson:2026-12-16:sentences:오늘 오후에 학교 앞에서 친구를 기다렸어요.",
+      "type": "sentences",
+      "text": "오늘 오후에 학교 앞에서 친구를 기다렸어요.",
+      "meaning": "今天下午我在学校前面等了朋友。",
+      "source": "原創日課 2026-12-16 / 9 · 複習",
+      "lessonDate": "2026-12-16",
+      "chapter": "2026-12-16 日課"
+    },
+    {
+      "id": "lesson:2026-12-16:words:받다",
+      "type": "words",
+      "text": "받다",
+      "meaning": "收到；接受",
+      "source": "原創日課 2026-12-16 / 10 · 複習",
+      "lessonDate": "2026-12-16",
+      "chapter": "2026-12-16 日課"
+    },
+    {
+      "id": "lesson:2026-12-16:sentences:선생님께 받은 책을 열심히 읽을 것 같아요.",
+      "type": "sentences",
+      "text": "선생님께 받은 책을 열심히 읽을 것 같아요.",
+      "meaning": "我好像会认真读从老师那里收到的书。",
+      "source": "原創日課 2026-12-16 / 10 · 複習",
+      "lessonDate": "2026-12-16",
+      "chapter": "2026-12-16 日課"
+    },
+    {
+      "id": "lesson:2026-12-17:words:안경",
+      "type": "words",
+      "text": "안경",
+      "meaning": "眼镜",
+      "source": "原創日課 2026-12-17 / 1 · 拓展",
+      "lessonDate": "2026-12-17",
+      "chapter": "2026-12-17 日課"
+    },
+    {
+      "id": "lesson:2026-12-17:sentences:저는 공부할 때 안경을 써요.",
+      "type": "sentences",
+      "text": "저는 공부할 때 안경을 써요.",
+      "meaning": "我学习的时候戴眼镜。",
+      "source": "原創日課 2026-12-17 / 1 · 拓展",
+      "lessonDate": "2026-12-17",
+      "chapter": "2026-12-17 日課"
+    },
+    {
+      "id": "lesson:2026-12-17:words:다르다",
+      "type": "words",
+      "text": "다르다",
+      "meaning": "不同；不一样",
+      "source": "原創日課 2026-12-17 / 2 · 拓展",
+      "lessonDate": "2026-12-17",
+      "chapter": "2026-12-17 日課"
+    },
+    {
+      "id": "lesson:2026-12-17:sentences:저와 친구는 좋아하는 음식이 달라요.",
+      "type": "sentences",
+      "text": "저와 친구는 좋아하는 음식이 달라요.",
+      "meaning": "我和朋友喜欢的食物不同。",
+      "source": "原創日課 2026-12-17 / 2 · 拓展",
+      "lessonDate": "2026-12-17",
+      "chapter": "2026-12-17 日課"
+    },
+    {
+      "id": "lesson:2026-12-17:words:느낌",
+      "type": "words",
+      "text": "느낌",
+      "meaning": "感觉；印象",
+      "source": "原創日課 2026-12-17 / 3 · 拓展",
+      "lessonDate": "2026-12-17",
+      "chapter": "2026-12-17 日課"
+    },
+    {
+      "id": "lesson:2026-12-17:sentences:이 커피숍은 조용한 느낌이 좋아요.",
+      "type": "sentences",
+      "text": "이 커피숍은 조용한 느낌이 좋아요.",
+      "meaning": "这家咖啡店安静的感觉很好。",
+      "source": "原創日課 2026-12-17 / 3 · 拓展",
+      "lessonDate": "2026-12-17",
+      "chapter": "2026-12-17 日課"
+    },
+    {
+      "id": "lesson:2026-12-17:words:가볍다",
+      "type": "words",
+      "text": "가볍다",
+      "meaning": "轻；轻便",
+      "source": "原創日課 2026-12-17 / 4 · 拓展",
+      "lessonDate": "2026-12-17",
+      "chapter": "2026-12-17 日課"
+    },
+    {
+      "id": "lesson:2026-12-17:sentences:운동할 때는 가벼운 안경을 써요.",
+      "type": "sentences",
+      "text": "운동할 때는 가벼운 안경을 써요.",
+      "meaning": "运动的时候我戴轻便的眼镜。",
+      "source": "原創日課 2026-12-17 / 4 · 拓展",
+      "lessonDate": "2026-12-17",
+      "chapter": "2026-12-17 日課"
+    },
+    {
+      "id": "lesson:2026-12-17:words:유행하다",
+      "type": "words",
+      "text": "유행하다",
+      "meaning": "流行；时兴",
+      "source": "原創日課 2026-12-17 / 5 · 拓展",
+      "lessonDate": "2026-12-17",
+      "chapter": "2026-12-17 日課"
+    },
+    {
+      "id": "lesson:2026-12-17:sentences:요즘 이 가수의 노래가 많이 유행해요.",
+      "type": "sentences",
+      "text": "요즘 이 가수의 노래가 많이 유행해요.",
+      "meaning": "最近这位歌手的歌很流行。",
+      "source": "原創日課 2026-12-17 / 5 · 拓展",
+      "lessonDate": "2026-12-17",
+      "chapter": "2026-12-17 日課"
+    },
+    {
+      "id": "lesson:2026-12-17:words:기분",
+      "type": "words",
+      "text": "기분",
+      "meaning": "心情；情绪",
+      "source": "原創日課 2026-12-17 / 6 · 拓展",
+      "lessonDate": "2026-12-17",
+      "chapter": "2026-12-17 日課"
+    },
+    {
+      "id": "lesson:2026-12-17:sentences:주말에 산책을 하면 기분이 좋아져요.",
+      "type": "sentences",
+      "text": "주말에 산책을 하면 기분이 좋아져요.",
+      "meaning": "周末散步的话，心情会变好。",
+      "source": "原創日課 2026-12-17 / 6 · 拓展",
+      "lessonDate": "2026-12-17",
+      "chapter": "2026-12-17 日課"
+    },
+    {
+      "id": "lesson:2026-12-17:words:벗다",
+      "type": "words",
+      "text": "벗다",
+      "meaning": "摘下；脱掉",
+      "source": "原創日課 2026-12-17 / 7 · 拓展",
+      "lessonDate": "2026-12-17",
+      "chapter": "2026-12-17 日課"
+    },
+    {
+      "id": "lesson:2026-12-17:sentences:집에 돌아가서 안경을 벗었어요.",
+      "type": "sentences",
+      "text": "집에 돌아가서 안경을 벗었어요.",
+      "meaning": "回到家后摘下了眼镜。",
+      "source": "原創日課 2026-12-17 / 7 · 拓展",
+      "lessonDate": "2026-12-17",
+      "chapter": "2026-12-17 日課"
+    },
+    {
+      "id": "lesson:2026-12-17:words:쓰다",
+      "type": "words",
+      "text": "쓰다",
+      "meaning": "戴（眼镜/帽子）；写；使用",
+      "source": "原創日課 2026-12-17 / 8 · 複習",
+      "lessonDate": "2026-12-17",
+      "chapter": "2026-12-17 日課"
+    },
+    {
+      "id": "lesson:2026-12-17:sentences:외출할 때는 다른 안경을 바꿔서 써요.",
+      "type": "sentences",
+      "text": "외출할 때는 다른 안경을 바꿔서 써요.",
+      "meaning": "外出的时候会换戴另一副眼镜。",
+      "source": "原創日課 2026-12-17 / 8 · 複習",
+      "lessonDate": "2026-12-17",
+      "chapter": "2026-12-17 日課"
+    },
+    {
+      "id": "lesson:2026-12-17:words:좋다",
+      "type": "words",
+      "text": "좋다",
+      "meaning": "好；令人满意",
+      "source": "原創日課 2026-12-17 / 9 · 複習",
+      "lessonDate": "2026-12-17",
+      "chapter": "2026-12-17 日課"
+    },
+    {
+      "id": "lesson:2026-12-17:sentences:날씨가 따뜻해져서 기분이 참 좋아요.",
+      "type": "sentences",
+      "text": "날씨가 따뜻해져서 기분이 참 좋아요.",
+      "meaning": "天气变暖了，心情真好。",
+      "source": "原創日課 2026-12-17 / 9 · 複習",
+      "lessonDate": "2026-12-17",
+      "chapter": "2026-12-17 日課"
+    },
+    {
+      "id": "lesson:2026-12-17:words:자주",
+      "type": "words",
+      "text": "자주",
+      "meaning": "经常；常常",
+      "source": "原創日課 2026-12-17 / 10 · 複習",
+      "lessonDate": "2026-12-17",
+      "chapter": "2026-12-17 日課"
+    },
+    {
+      "id": "lesson:2026-12-17:sentences:저는 편한 안경을 자주 써요.",
+      "type": "sentences",
+      "text": "저는 편한 안경을 자주 써요.",
+      "meaning": "我经常戴舒服的眼镜。",
+      "source": "原創日課 2026-12-17 / 10 · 複習",
+      "lessonDate": "2026-12-17",
+      "chapter": "2026-12-17 日課"
+    },
+    {
+      "id": "lesson:2026-12-19:words:동물",
+      "type": "words",
+      "text": "동물",
+      "meaning": "动物",
+      "source": "原創日課 2026-12-19 / 1 · 拓展",
+      "lessonDate": "2026-12-19",
+      "chapter": "2026-12-19 日課"
+    },
+    {
+      "id": "lesson:2026-12-19:sentences:동물마다 잠을 자는 시간이 달라요.",
+      "type": "sentences",
+      "text": "동물마다 잠을 자는 시간이 달라요.",
+      "meaning": "每种动物睡觉的时间都不同。",
+      "source": "原創日課 2026-12-19 / 1 · 拓展",
+      "lessonDate": "2026-12-19",
+      "chapter": "2026-12-19 日課"
+    },
+    {
+      "id": "lesson:2026-12-19:words:자다",
+      "type": "words",
+      "text": "자다",
+      "meaning": "睡觉；睡眠",
+      "source": "原創日課 2026-12-19 / 2 · 拓展",
+      "lessonDate": "2026-12-19",
+      "chapter": "2026-12-19 日課"
+    },
+    {
+      "id": "lesson:2026-12-19:sentences:저는 보통 밤 열한 시쯤에 자요.",
+      "type": "sentences",
+      "text": "저는 보통 밤 열한 시쯤에 자요.",
+      "meaning": "我通常晚上十一点左右睡觉。",
+      "source": "原創日課 2026-12-19 / 2 · 拓展",
+      "lessonDate": "2026-12-19",
+      "chapter": "2026-12-19 日課"
+    },
+    {
+      "id": "lesson:2026-12-19:words:괜찮다",
+      "type": "words",
+      "text": "괜찮다",
+      "meaning": "没关系；不要紧；还可以",
+      "source": "原創日課 2026-12-19 / 3 · 拓展",
+      "lessonDate": "2026-12-19",
+      "chapter": "2026-12-19 日課"
+    },
+    {
+      "id": "lesson:2026-12-19:sentences:하루에 여섯 시간만 자도 괜찮아요.",
+      "type": "sentences",
+      "text": "하루에 여섯 시간만 자도 괜찮아요.",
+      "meaning": "一天只睡六小时也没关系。",
+      "source": "原創日課 2026-12-19 / 3 · 拓展",
+      "lessonDate": "2026-12-19",
+      "chapter": "2026-12-19 日課"
+    },
+    {
+      "id": "lesson:2026-12-19:words:시간",
+      "type": "words",
+      "text": "시간",
+      "meaning": "时间；小时",
+      "source": "原創日課 2026-12-19 / 4 · 複習",
+      "lessonDate": "2026-12-19",
+      "chapter": "2026-12-19 日課"
+    },
+    {
+      "id": "lesson:2026-12-19:sentences:도서관에서 세 시간쯤 공부했어요.",
+      "type": "sentences",
+      "text": "도서관에서 세 시간쯤 공부했어요.",
+      "meaning": "在图书馆学习了大约三个小时。",
+      "source": "原創日課 2026-12-19 / 4 · 複習",
+      "lessonDate": "2026-12-19",
+      "chapter": "2026-12-19 日課"
+    },
+    {
+      "id": "lesson:2026-12-19:words:연락하다",
+      "type": "words",
+      "text": "연락하다",
+      "meaning": "联系；联络",
+      "source": "原創日課 2026-12-19 / 5 · 複習",
+      "lessonDate": "2026-12-19",
+      "chapter": "2026-12-19 日課"
+    },
+    {
+      "id": "lesson:2026-12-19:sentences:오늘 저녁에 친구에게 연락할 거예요.",
+      "type": "sentences",
+      "text": "오늘 저녁에 친구에게 연락할 거예요.",
+      "meaning": "今天晚上我会联系朋友。",
+      "source": "原創日課 2026-12-19 / 5 · 複習",
+      "lessonDate": "2026-12-19",
+      "chapter": "2026-12-19 日課"
+    },
+    {
+      "id": "lesson:2026-12-20:words:딸기",
+      "type": "words",
+      "text": "딸기",
+      "meaning": "草莓",
+      "source": "原創日課 2026-12-20 / 1 · 拓展",
+      "lessonDate": "2026-12-20",
+      "chapter": "2026-12-20 日課"
+    },
+    {
+      "id": "lesson:2026-12-20:sentences:우리 고향에서는 봄에 딸기가 많이 나요.",
+      "type": "sentences",
+      "text": "우리 고향에서는 봄에 딸기가 많이 나요.",
+      "meaning": "我们家乡春天盛产草莓。",
+      "source": "原創日課 2026-12-20 / 1 · 拓展",
+      "lessonDate": "2026-12-20",
+      "chapter": "2026-12-20 日課"
+    },
+    {
+      "id": "lesson:2026-12-20:words:축제",
+      "type": "words",
+      "text": "축제",
+      "meaning": "庆典；节日活动",
+      "source": "原創日課 2026-12-20 / 2 · 拓展",
+      "lessonDate": "2026-12-20",
+      "chapter": "2026-12-20 日課"
+    },
+    {
+      "id": "lesson:2026-12-20:sentences:사월마다 고향에서 큰 축제를 해요.",
+      "type": "sentences",
+      "text": "사월마다 고향에서 큰 축제를 해요.",
+      "meaning": "每年四月家乡都会举办大型庆典。",
+      "source": "原創日課 2026-12-20 / 2 · 拓展",
+      "lessonDate": "2026-12-20",
+      "chapter": "2026-12-20 日課"
+    },
+    {
+      "id": "lesson:2026-12-20:words:시장",
+      "type": "words",
+      "text": "시장",
+      "meaning": "市场；集市",
+      "source": "原創日課 2026-12-20 / 3 · 拓展",
+      "lessonDate": "2026-12-20",
+      "chapter": "2026-12-20 日課"
+    },
+    {
+      "id": "lesson:2026-12-20:sentences:축제에서는 과일을 시장보다 싸게 살 수 있어요.",
+      "type": "sentences",
+      "text": "축제에서는 과일을 시장보다 싸게 살 수 있어요.",
+      "meaning": "在庆典上可以比市场更便宜地买到水果。",
+      "source": "原創日課 2026-12-20 / 3 · 拓展",
+      "lessonDate": "2026-12-20",
+      "chapter": "2026-12-20 日課"
+    },
+    {
+      "id": "lesson:2026-12-20:words:자료",
+      "type": "words",
+      "text": "자료",
+      "meaning": "资料；材料",
+      "source": "原創日課 2026-12-20 / 4 · 複習",
+      "lessonDate": "2026-12-20",
+      "chapter": "2026-12-20 日課"
+    },
+    {
+      "id": "lesson:2026-12-20:sentences:회의 전에 필요한 자료를 미리 확인해 봤어요.",
+      "type": "sentences",
+      "text": "회의 전에 필요한 자료를 미리 확인해 봤어요.",
+      "meaning": "我在开会前提前核对了一遍所需的资料。",
+      "source": "原創日課 2026-12-20 / 4 · 複習",
+      "lessonDate": "2026-12-20",
+      "chapter": "2026-12-20 日課"
+    },
+    {
+      "id": "lesson:2026-12-20:words:준비하다",
+      "type": "words",
+      "text": "준비하다",
+      "meaning": "准备；筹备",
+      "source": "原創日課 2026-12-20 / 5 · 複習",
+      "lessonDate": "2026-12-20",
+      "chapter": "2026-12-20 日課"
+    },
+    {
+      "id": "lesson:2026-12-20:sentences:친구들과 함께 학교 축제를 준비하고 있어요.",
+      "type": "sentences",
+      "text": "친구들과 함께 학교 축제를 준비하고 있어요.",
+      "meaning": "我正在和朋友们一起筹备学校庆典。",
+      "source": "原創日課 2026-12-20 / 5 · 複習",
+      "lessonDate": "2026-12-20",
+      "chapter": "2026-12-20 日課"
+    },
+    {
+      "id": "lesson:2026-12-21:words:건강",
+      "type": "words",
+      "text": "건강",
+      "meaning": "健康",
+      "source": "原創日課 2026-12-21 / 1 · 拓展",
+      "lessonDate": "2026-12-21",
+      "chapter": "2026-12-21 日課"
+    },
+    {
+      "id": "lesson:2026-12-21:sentences:매일 조금씩 운동하면 건강에 아주 좋아요.",
+      "type": "sentences",
+      "text": "매일 조금씩 운동하면 건강에 아주 좋아요.",
+      "meaning": "每天稍微运动一点对健康非常好。",
+      "source": "原創日課 2026-12-21 / 1 · 拓展",
+      "lessonDate": "2026-12-21",
+      "chapter": "2026-12-21 日課"
+    },
+    {
+      "id": "lesson:2026-12-21:words:넣다",
+      "type": "words",
+      "text": "넣다",
+      "meaning": "放；放入；装入",
+      "source": "原創日課 2026-12-21 / 2 · 拓展",
+      "lessonDate": "2026-12-21",
+      "chapter": "2026-12-21 日課"
+    },
+    {
+      "id": "lesson:2026-12-21:sentences:가방 안에 노트와 볼펜을 넣었어요.",
+      "type": "sentences",
+      "text": "가방 안에 노트와 볼펜을 넣었어요.",
+      "meaning": "我在包里面放了笔记本和圆珠笔。",
+      "source": "原創日課 2026-12-21 / 2 · 拓展",
+      "lessonDate": "2026-12-21",
+      "chapter": "2026-12-21 日課"
+    },
+    {
+      "id": "lesson:2026-12-21:words:방법",
+      "type": "words",
+      "text": "방법",
+      "meaning": "方法；办法",
+      "source": "原創日課 2026-12-21 / 3 · 拓展",
+      "lessonDate": "2026-12-21",
+      "chapter": "2026-12-21 日課"
+    },
+    {
+      "id": "lesson:2026-12-21:sentences:단어를 자주 듣는 것이 좋은 공부 방법이에요.",
+      "type": "sentences",
+      "text": "단어를 자주 듣는 것이 좋은 공부 방법이에요.",
+      "meaning": "常听单词是很好的学习方法。",
+      "source": "原創日課 2026-12-21 / 3 · 拓展",
+      "lessonDate": "2026-12-21",
+      "chapter": "2026-12-21 日課"
+    },
+    {
+      "id": "lesson:2026-12-21:words:회의",
+      "type": "words",
+      "text": "회의",
+      "meaning": "会议；商议",
+      "source": "原創日課 2026-12-21 / 4 · 複習",
+      "lessonDate": "2026-12-21",
+      "chapter": "2026-12-21 日課"
+    },
+    {
+      "id": "lesson:2026-12-21:sentences:오후 회의는 세 시에 시작할 거예요.",
+      "type": "sentences",
+      "text": "오후 회의는 세 시에 시작할 거예요.",
+      "meaning": "下午的会议将在三点开始。",
+      "source": "原創日課 2026-12-21 / 4 · 複習",
+      "lessonDate": "2026-12-21",
+      "chapter": "2026-12-21 日課"
+    },
+    {
+      "id": "lesson:2026-12-21:words:있다",
+      "type": "words",
+      "text": "있다",
+      "meaning": "有；在；存在",
+      "source": "原創日課 2026-12-21 / 5 · 複習",
+      "lessonDate": "2026-12-21",
+      "chapter": "2026-12-21 日課"
+    },
+    {
+      "id": "lesson:2026-12-21:sentences:이 음식에는 소금이 많이 들어 있어요.",
+      "type": "sentences",
+      "text": "이 음식에는 소금이 많이 들어 있어요.",
+      "meaning": "这道食物里面放了很多盐。",
+      "source": "原創日課 2026-12-21 / 5 · 複習",
+      "lessonDate": "2026-12-21",
+      "chapter": "2026-12-21 日課"
     }
   ],
-  "sourceHash": "07f4f4dd1db784d0ee1ad4393e5a19f805e09999fbea948c91008f9b213c5748"
+  "sourceHash": "3a5a6a8d487b6268bc30572513eb6347585efe20ed2745ca5f787ec697b75a98"
 }
