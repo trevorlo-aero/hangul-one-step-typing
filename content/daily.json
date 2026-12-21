@@ -2,9 +2,9 @@
   "kind": "hangul-content-pack",
   "schemaVersion": 1,
   "packId": "daily-lessons",
-  "revision": 6,
+  "revision": 7,
   "title": "每日詞句",
-  "publishedAt": "2026-12-20T15:46:03.641Z",
+  "publishedAt": "2026-12-21T14:02:44.158Z",
   "items": [
     {
       "id": "lesson:2026-11-11:words:일정",
@@ -4235,7 +4235,97 @@
       "source": "原創日課 2026-12-21 / 5 · 複習",
       "lessonDate": "2026-12-21",
       "chapter": "2026-12-21 日課"
+    },
+    {
+      "id": "lesson:2026-12-22:words:동전",
+      "type": "words",
+      "text": "동전",
+      "meaning": "硬币",
+      "source": "原創日課 2026-12-22 / 1 · 拓展",
+      "lessonDate": "2026-12-22",
+      "chapter": "2026-12-22 日課"
+    },
+    {
+      "id": "lesson:2026-12-22:sentences:지갑 안에 동전이 다섯 개 있어요.",
+      "type": "sentences",
+      "text": "지갑 안에 동전이 다섯 개 있어요.",
+      "meaning": "钱包里有五个硬币。",
+      "source": "原創日課 2026-12-22 / 1 · 拓展",
+      "lessonDate": "2026-12-22",
+      "chapter": "2026-12-22 日課"
+    },
+    {
+      "id": "lesson:2026-12-22:words:지폐",
+      "type": "words",
+      "text": "지폐",
+      "meaning": "纸币；钞票",
+      "source": "原創日課 2026-12-22 / 2 · 拓展",
+      "lessonDate": "2026-12-22",
+      "chapter": "2026-12-22 日課"
+    },
+    {
+      "id": "lesson:2026-12-22:sentences:저는 가게에서 지폐로 가격을 계산했어요.",
+      "type": "sentences",
+      "text": "저는 가게에서 지폐로 가격을 계산했어요.",
+      "meaning": "我在店里用纸币结了账。",
+      "source": "原創日課 2026-12-22 / 2 · 拓展",
+      "lessonDate": "2026-12-22",
+      "chapter": "2026-12-22 日課"
+    },
+    {
+      "id": "lesson:2026-12-22:words:종이",
+      "type": "words",
+      "text": "종이",
+      "meaning": "纸；纸张",
+      "source": "原創日課 2026-12-22 / 3 · 拓展",
+      "lessonDate": "2026-12-22",
+      "chapter": "2026-12-22 日課"
+    },
+    {
+      "id": "lesson:2026-12-22:sentences:선생님께서 학생들에게 종이를 한 장씩 주셨어요.",
+      "type": "sentences",
+      "text": "선생님께서 학생들에게 종이를 한 장씩 주셨어요.",
+      "meaning": "老师给学生们每人发了一张纸。",
+      "source": "原創日課 2026-12-22 / 3 · 拓展",
+      "lessonDate": "2026-12-22",
+      "chapter": "2026-12-22 日課"
+    },
+    {
+      "id": "lesson:2026-12-22:words:사용하다",
+      "type": "words",
+      "text": "사용하다",
+      "meaning": "使用；运用",
+      "source": "原創日課 2026-12-22 / 4 · 複習",
+      "lessonDate": "2026-12-22",
+      "chapter": "2026-12-22 日課"
+    },
+    {
+      "id": "lesson:2026-12-22:sentences:이 노트는 종이가 좋아서 오래 사용할 수 있어요.",
+      "type": "sentences",
+      "text": "이 노트는 종이가 좋아서 오래 사용할 수 있어요.",
+      "meaning": "这本笔记本纸张很好，可以长久使用。",
+      "source": "原創日課 2026-12-22 / 4 · 複習",
+      "lessonDate": "2026-12-22",
+      "chapter": "2026-12-22 日課"
+    },
+    {
+      "id": "lesson:2026-12-22:words:돈",
+      "type": "words",
+      "text": "돈",
+      "meaning": "钱；金钱",
+      "source": "原創日課 2026-12-22 / 5 · 複習",
+      "lessonDate": "2026-12-22",
+      "chapter": "2026-12-22 日課"
+    },
+    {
+      "id": "lesson:2026-12-22:sentences:이 가방은 가격도 싸고 돈이 많이 들지 않아요.",
+      "type": "sentences",
+      "text": "이 가방은 가격도 싸고 돈이 많이 들지 않아요.",
+      "meaning": "这个包价格便宜，不需要花很多钱。",
+      "source": "原創日課 2026-12-22 / 5 · 複習",
+      "lessonDate": "2026-12-22",
+      "chapter": "2026-12-22 日課"
     }
   ],
-  "sourceHash": "3a5a6a8d487b6268bc30572513eb6347585efe20ed2745ca5f787ec697b75a98"
+  "sourceHash": "db8b80b1008034a97274142618071449fffe8560e4664ea3fbc6d10f89f0be76"
 }
