@@ -2,9 +2,9 @@
   "kind": "hangul-content-pack",
   "schemaVersion": 1,
   "packId": "daily-lessons",
-  "revision": 7,
+  "revision": 8,
   "title": "每日詞句",
-  "publishedAt": "2026-12-21T14:02:44.158Z",
+  "publishedAt": "2026-12-22T14:02:36.805Z",
   "items": [
     {
       "id": "lesson:2026-11-11:words:일정",
@@ -4325,7 +4325,97 @@
       "source": "原創日課 2026-12-22 / 5 · 複習",
       "lessonDate": "2026-12-22",
       "chapter": "2026-12-22 日課"
+    },
+    {
+      "id": "lesson:2026-12-23:words:신청하다",
+      "type": "words",
+      "text": "신청하다",
+      "meaning": "申请；报名",
+      "source": "原創日課 2026-12-23 / 1 · 拓展",
+      "lessonDate": "2026-12-23",
+      "chapter": "2026-12-23 日課"
+    },
+    {
+      "id": "lesson:2026-12-23:sentences:학교 농구 대회에 참가 신청을 했어요.",
+      "type": "sentences",
+      "text": "학교 농구 대회에 참가 신청을 했어요.",
+      "meaning": "我报名参加了学校篮球比赛。",
+      "source": "原創日課 2026-12-23 / 1 · 拓展",
+      "lessonDate": "2026-12-23",
+      "chapter": "2026-12-23 日課"
+    },
+    {
+      "id": "lesson:2026-12-23:words:운동장",
+      "type": "words",
+      "text": "운동장",
+      "meaning": "操场；运动场",
+      "source": "原創日課 2026-12-23 / 2 · 拓展",
+      "lessonDate": "2026-12-23",
+      "chapter": "2026-12-23 日課"
+    },
+    {
+      "id": "lesson:2026-12-23:sentences:학생들이 운동장에서 축구를 하고 있어요.",
+      "type": "sentences",
+      "text": "학생들이 운동장에서 축구를 하고 있어요.",
+      "meaning": "学生们正在操场上踢足球。",
+      "source": "原創日課 2026-12-23 / 2 · 拓展",
+      "lessonDate": "2026-12-23",
+      "chapter": "2026-12-23 日課"
+    },
+    {
+      "id": "lesson:2026-12-23:words:알리다",
+      "type": "words",
+      "text": "알리다",
+      "meaning": "通知；告知",
+      "source": "原創日課 2026-12-23 / 3 · 拓展",
+      "lessonDate": "2026-12-23",
+      "chapter": "2026-12-23 日課"
+    },
+    {
+      "id": "lesson:2026-12-23:sentences:친구들에게 대회 시간을 미리 알려 주었어요.",
+      "type": "sentences",
+      "text": "친구들에게 대회 시간을 미리 알려 주었어요.",
+      "meaning": "我提前通知了朋友们比赛时间。",
+      "source": "原創日課 2026-12-23 / 3 · 拓展",
+      "lessonDate": "2026-12-23",
+      "chapter": "2026-12-23 日課"
+    },
+    {
+      "id": "lesson:2026-12-23:words:장소",
+      "type": "words",
+      "text": "장소",
+      "meaning": "场所；地点",
+      "source": "原創日課 2026-12-23 / 4 · 複習",
+      "lessonDate": "2026-12-23",
+      "chapter": "2026-12-23 日課"
+    },
+    {
+      "id": "lesson:2026-12-23:sentences:시간과 장소를 알려 주려고 이메일을 보냈어요.",
+      "type": "sentences",
+      "text": "시간과 장소를 알려 주려고 이메일을 보냈어요.",
+      "meaning": "为了告知时间和地点，我发了电子邮件。",
+      "source": "原創日課 2026-12-23 / 4 · 複習",
+      "lessonDate": "2026-12-23",
+      "chapter": "2026-12-23 日課"
+    },
+    {
+      "id": "lesson:2026-12-23:words:오전",
+      "type": "words",
+      "text": "오전",
+      "meaning": "上午；午前",
+      "source": "原創日課 2026-12-23 / 5 · 複習",
+      "lessonDate": "2026-12-23",
+      "chapter": "2026-12-23 日課"
+    },
+    {
+      "id": "lesson:2026-12-23:sentences:토요일 오전 열 시에 학교 앞에서 만나요.",
+      "type": "sentences",
+      "text": "토요일 오전 열 시에 학교 앞에서 만나요.",
+      "meaning": "周六上午十点在学校前面见。",
+      "source": "原創日課 2026-12-23 / 5 · 複習",
+      "lessonDate": "2026-12-23",
+      "chapter": "2026-12-23 日課"
     }
   ],
-  "sourceHash": "db8b80b1008034a97274142618071449fffe8560e4664ea3fbc6d10f89f0be76"
+  "sourceHash": "c4b8379b3e0b6c6f20b3b68d72d48448b56dc411283997697e2ac95defb19a2f"
 }
