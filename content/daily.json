@@ -2,9 +2,9 @@
   "kind": "hangul-content-pack",
   "schemaVersion": 1,
   "packId": "daily-lessons",
-  "revision": 8,
+  "revision": 9,
   "title": "每日詞句",
-  "publishedAt": "2026-12-22T14:02:36.805Z",
+  "publishedAt": "2026-12-23T14:58:31.579Z",
   "items": [
     {
       "id": "lesson:2026-11-11:words:일정",
@@ -4415,7 +4415,97 @@
       "source": "原創日課 2026-12-23 / 5 · 複習",
       "lessonDate": "2026-12-23",
       "chapter": "2026-12-23 日課"
+    },
+    {
+      "id": "lesson:2026-12-24:words:음료수",
+      "type": "words",
+      "text": "음료수",
+      "meaning": "饮料；饮品",
+      "source": "原創日課 2026-12-24 / 1 · 拓展",
+      "lessonDate": "2026-12-24",
+      "chapter": "2026-12-24 日課"
+    },
+    {
+      "id": "lesson:2026-12-24:sentences:저는 식사 후에 시원한 음료수를 자주 마셔요.",
+      "type": "sentences",
+      "text": "저는 식사 후에 시원한 음료수를 자주 마셔요.",
+      "meaning": "我饭后经常喝冰凉的饮料。",
+      "source": "原創日課 2026-12-24 / 1 · 拓展",
+      "lessonDate": "2026-12-24",
+      "chapter": "2026-12-24 日課"
+    },
+    {
+      "id": "lesson:2026-12-24:words:간단하다",
+      "type": "words",
+      "text": "간단하다",
+      "meaning": "简单；简易",
+      "source": "原創日課 2026-12-24 / 2 · 拓展",
+      "lessonDate": "2026-12-24",
+      "chapter": "2026-12-24 日課"
+    },
+    {
+      "id": "lesson:2026-12-24:sentences:이 요리는 만드는 방법이 간단해서 집에서 자주 만들어요.",
+      "type": "sentences",
+      "text": "이 요리는 만드는 방법이 간단해서 집에서 자주 만들어요.",
+      "meaning": "这道菜做法简单，所以我常在家里做。",
+      "source": "原創日課 2026-12-24 / 2 · 拓展",
+      "lessonDate": "2026-12-24",
+      "chapter": "2026-12-24 日課"
+    },
+    {
+      "id": "lesson:2026-12-24:words:걸리다",
+      "type": "words",
+      "text": "걸리다",
+      "meaning": "花费（时间）；耗时",
+      "source": "原創日課 2026-12-24 / 3 · 拓展",
+      "lessonDate": "2026-12-24",
+      "chapter": "2026-12-24 日課"
+    },
+    {
+      "id": "lesson:2026-12-24:sentences:이 음식을 만드는 데 시간이 한 시간쯤 걸려요.",
+      "type": "sentences",
+      "text": "이 음식을 만드는 데 시간이 한 시간쯤 걸려요.",
+      "meaning": "做这道食物大概需要花一个小时。",
+      "source": "原創日課 2026-12-24 / 3 · 拓展",
+      "lessonDate": "2026-12-24",
+      "chapter": "2026-12-24 日課"
+    },
+    {
+      "id": "lesson:2026-12-24:words:음식",
+      "type": "words",
+      "text": "음식",
+      "meaning": "食物；饭菜",
+      "source": "原創日課 2026-12-24 / 4 · 複習",
+      "lessonDate": "2026-12-24",
+      "chapter": "2026-12-24 日課"
+    },
+    {
+      "id": "lesson:2026-12-24:sentences:음식을 먹은 후에 따뜻한 차를 한 잔 마셨어요.",
+      "type": "sentences",
+      "text": "음식을 먹은 후에 따뜻한 차를 한 잔 마셨어요.",
+      "meaning": "吃完饭之后，我喝了一杯热茶。",
+      "source": "原創日課 2026-12-24 / 4 · 複習",
+      "lessonDate": "2026-12-24",
+      "chapter": "2026-12-24 日課"
+    },
+    {
+      "id": "lesson:2026-12-24:words:받다",
+      "type": "words",
+      "text": "받다",
+      "meaning": "收到；得到；接受",
+      "source": "原創日課 2026-12-24 / 5 · 複習",
+      "lessonDate": "2026-12-24",
+      "chapter": "2026-12-24 日課"
+    },
+    {
+      "id": "lesson:2026-12-24:sentences:어제 선생님께 맛있는 한국 전통 음식을 받았어요.",
+      "type": "sentences",
+      "text": "어제 선생님께 맛있는 한국 전통 음식을 받았어요.",
+      "meaning": "昨天从老师那里收到了好吃的韩国传统食物。",
+      "source": "原創日課 2026-12-24 / 5 · 複習",
+      "lessonDate": "2026-12-24",
+      "chapter": "2026-12-24 日課"
     }
   ],
-  "sourceHash": "c4b8379b3e0b6c6f20b3b68d72d48448b56dc411283997697e2ac95defb19a2f"
+  "sourceHash": "55f93a81b907d966afec7cd157cd6eb3ab4f82a819832324a053302b10bcccfb"
 }
