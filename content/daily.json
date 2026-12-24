@@ -2,9 +2,9 @@
   "kind": "hangul-content-pack",
   "schemaVersion": 1,
   "packId": "daily-lessons",
-  "revision": 9,
+  "revision": 10,
   "title": "每日詞句",
-  "publishedAt": "2026-12-23T14:58:31.579Z",
+  "publishedAt": "2026-12-24T14:02:45.180Z",
   "items": [
     {
       "id": "lesson:2026-11-11:words:일정",
@@ -4505,7 +4505,97 @@
       "source": "原創日課 2026-12-24 / 5 · 複習",
       "lessonDate": "2026-12-24",
       "chapter": "2026-12-24 日課"
+    },
+    {
+      "id": "lesson:2026-12-25:words:풀다",
+      "type": "words",
+      "text": "풀다",
+      "meaning": "解答（题目）；解开",
+      "source": "原創日課 2026-12-25 / 1 · 拓展",
+      "lessonDate": "2026-12-25",
+      "chapter": "2026-12-25 日課"
+    },
+    {
+      "id": "lesson:2026-12-25:sentences:이 수학 문제는 생각보다 빨리 풀었어요.",
+      "type": "sentences",
+      "text": "이 수학 문제는 생각보다 빨리 풀었어요.",
+      "meaning": "这道数学题比想象中解得快。",
+      "source": "原創日課 2026-12-25 / 1 · 拓展",
+      "lessonDate": "2026-12-25",
+      "chapter": "2026-12-25 日課"
+    },
+    {
+      "id": "lesson:2026-12-25:words:앉다",
+      "type": "words",
+      "text": "앉다",
+      "meaning": "坐；就座",
+      "source": "原創日課 2026-12-25 / 2 · 拓展",
+      "lessonDate": "2026-12-25",
+      "chapter": "2026-12-25 日課"
+    },
+    {
+      "id": "lesson:2026-12-25:sentences:계속 책상 앞에 앉아 있으면 허리가 아파요.",
+      "type": "sentences",
+      "text": "계속 책상 앞에 앉아 있으면 허리가 아파요.",
+      "meaning": "一直坐在书桌前的话，腰会痛。",
+      "source": "原創日課 2026-12-25 / 2 · 拓展",
+      "lessonDate": "2026-12-25",
+      "chapter": "2026-12-25 日課"
+    },
+    {
+      "id": "lesson:2026-12-25:words:걷다",
+      "type": "words",
+      "text": "걷다",
+      "meaning": "走；步行",
+      "source": "原創日課 2026-12-25 / 3 · 拓展",
+      "lessonDate": "2026-12-25",
+      "chapter": "2026-12-25 日課"
+    },
+    {
+      "id": "lesson:2026-12-25:sentences:저녁을 먹은 후에 공원에서 삼십 분쯤 걸었어요.",
+      "type": "sentences",
+      "text": "저녁을 먹은 후에 공원에서 삼십 분쯤 걸었어요.",
+      "meaning": "吃完晚饭后，在公园里走了大约三十分钟。",
+      "source": "原創日課 2026-12-25 / 3 · 拓展",
+      "lessonDate": "2026-12-25",
+      "chapter": "2026-12-25 日課"
+    },
+    {
+      "id": "lesson:2026-12-25:words:어렵다",
+      "type": "words",
+      "text": "어렵다",
+      "meaning": "困难；难",
+      "source": "原創日課 2026-12-25 / 4 · 複習",
+      "lessonDate": "2026-12-25",
+      "chapter": "2026-12-25 日課"
+    },
+    {
+      "id": "lesson:2026-12-25:sentences:문제를 풀기 어려울 때는 잠시 쉬는 것이 좋아요.",
+      "type": "sentences",
+      "text": "문제를 풀기 어려울 때는 잠시 쉬는 것이 좋아요.",
+      "meaning": "解题感到困难的时候，稍微休息一下比较好。",
+      "source": "原創日課 2026-12-25 / 4 · 複習",
+      "lessonDate": "2026-12-25",
+      "chapter": "2026-12-25 日課"
+    },
+    {
+      "id": "lesson:2026-12-25:words:보내다",
+      "type": "words",
+      "text": "보내다",
+      "meaning": "发送；寄；（时间）度过",
+      "source": "原創日課 2026-12-25 / 5 · 複習",
+      "lessonDate": "2026-12-25",
+      "chapter": "2026-12-25 日課"
+    },
+    {
+      "id": "lesson:2026-12-25:sentences:숙제가 어려워서 선생님께 이메일을 보냈어요.",
+      "type": "sentences",
+      "text": "숙제가 어려워서 선생님께 이메일을 보냈어요.",
+      "meaning": "因为作业太难了，我给老师发了电子邮件。",
+      "source": "原創日課 2026-12-25 / 5 · 複習",
+      "lessonDate": "2026-12-25",
+      "chapter": "2026-12-25 日課"
     }
   ],
-  "sourceHash": "55f93a81b907d966afec7cd157cd6eb3ab4f82a819832324a053302b10bcccfb"
+  "sourceHash": "f7ff018fe72b87f475ee23818ed97b8a7f7a26ffe952cdc317b2259883e17c13"
 }
