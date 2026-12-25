@@ -2,9 +2,9 @@
   "kind": "hangul-content-pack",
   "schemaVersion": 1,
   "packId": "daily-lessons",
-  "revision": 10,
+  "revision": 11,
   "title": "每日詞句",
-  "publishedAt": "2026-12-24T14:02:45.180Z",
+  "publishedAt": "2026-12-25T14:02:21.998Z",
   "items": [
     {
       "id": "lesson:2026-11-11:words:일정",
@@ -4595,7 +4595,97 @@
       "source": "原創日課 2026-12-25 / 5 · 複習",
       "lessonDate": "2026-12-25",
       "chapter": "2026-12-25 日課"
+    },
+    {
+      "id": "lesson:2026-12-26:words:노래",
+      "type": "words",
+      "text": "노래",
+      "meaning": "歌；歌曲",
+      "source": "原創日課 2026-12-26 / 1 · 拓展",
+      "lessonDate": "2026-12-26",
+      "chapter": "2026-12-26 日課"
+    },
+    {
+      "id": "lesson:2026-12-26:sentences:할머니께서 부르시는 옛날 노래를 처음 들었어요.",
+      "type": "sentences",
+      "text": "할머니께서 부르시는 옛날 노래를 처음 들었어요.",
+      "meaning": "我第一次听到了奶奶唱的老歌。",
+      "source": "原創日課 2026-12-26 / 1 · 拓展",
+      "lessonDate": "2026-12-26",
+      "chapter": "2026-12-26 日課"
+    },
+    {
+      "id": "lesson:2026-12-26:words:듣다",
+      "type": "words",
+      "text": "듣다",
+      "meaning": "听；听见；听说",
+      "source": "原創日課 2026-12-26 / 2 · 拓展",
+      "lessonDate": "2026-12-26",
+      "chapter": "2026-12-26 日課"
+    },
+    {
+      "id": "lesson:2026-12-26:sentences:저는 아직 그 가수의 노래를 직접 들은 적이 없어요.",
+      "type": "sentences",
+      "text": "저는 아직 그 가수의 노래를 직접 들은 적이 없어요.",
+      "meaning": "我还没有亲耳听过那位歌手的歌。",
+      "source": "原創日課 2026-12-26 / 2 · 拓展",
+      "lessonDate": "2026-12-26",
+      "chapter": "2026-12-26 日課"
+    },
+    {
+      "id": "lesson:2026-12-26:words:처음",
+      "type": "words",
+      "text": "처음",
+      "meaning": "初次；第一次；起初",
+      "source": "原創日課 2026-12-26 / 3 · 拓展",
+      "lessonDate": "2026-12-26",
+      "chapter": "2026-12-26 日課"
+    },
+    {
+      "id": "lesson:2026-12-26:sentences:가족과 함께 큰 공연을 보는 것은 이번이 처음이에요.",
+      "type": "sentences",
+      "text": "가족과 함께 큰 공연을 보는 것은 이번이 처음이에요.",
+      "meaning": "和家人一起看大型演出，这次还是头一回。",
+      "source": "原創日課 2026-12-26 / 3 · 拓展",
+      "lessonDate": "2026-12-26",
+      "chapter": "2026-12-26 日課"
+    },
+    {
+      "id": "lesson:2026-12-26:words:공연",
+      "type": "words",
+      "text": "공연",
+      "meaning": "演出；公演；表演",
+      "source": "原創日課 2026-12-26 / 4 · 複習",
+      "lessonDate": "2026-12-26",
+      "chapter": "2026-12-26 日課"
+    },
+    {
+      "id": "lesson:2026-12-26:sentences:우리 가족은 토요일 저녁에 공연을 보러 갈 거예요.",
+      "type": "sentences",
+      "text": "우리 가족은 토요일 저녁에 공연을 보러 갈 거예요.",
+      "meaning": "我们一家人周六晚上打算去看演出。",
+      "source": "原創日課 2026-12-26 / 4 · 複習",
+      "lessonDate": "2026-12-26",
+      "chapter": "2026-12-26 日課"
+    },
+    {
+      "id": "lesson:2026-12-26:words:주다",
+      "type": "words",
+      "text": "주다",
+      "meaning": "给；赠送；给予",
+      "source": "原創日課 2026-12-26 / 5 · 複習",
+      "lessonDate": "2026-12-26",
+      "chapter": "2026-12-26 日課"
+    },
+    {
+      "id": "lesson:2026-12-26:sentences:어젯밤에 할머니께서 손자에게 공연 초대장을 주셨어요.",
+      "type": "sentences",
+      "text": "어젯밤에 할머니께서 손자에게 공연 초대장을 주셨어요.",
+      "meaning": "昨晚奶奶给了孙子演出邀请函。",
+      "source": "原創日課 2026-12-26 / 5 · 複習",
+      "lessonDate": "2026-12-26",
+      "chapter": "2026-12-26 日課"
     }
   ],
-  "sourceHash": "f7ff018fe72b87f475ee23818ed97b8a7f7a26ffe952cdc317b2259883e17c13"
+  "sourceHash": "8a6e35340b7ce45ad98ade8fd5de4a00e552eba5f1b09ec19a42d02927cf836d"
 }
