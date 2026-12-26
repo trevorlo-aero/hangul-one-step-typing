@@ -2,9 +2,9 @@
   "kind": "hangul-content-pack",
   "schemaVersion": 1,
   "packId": "daily-lessons",
-  "revision": 11,
+  "revision": 12,
   "title": "每日詞句",
-  "publishedAt": "2026-12-25T14:02:21.998Z",
+  "publishedAt": "2026-12-26T14:03:05.868Z",
   "items": [
     {
       "id": "lesson:2026-11-11:words:일정",
@@ -4685,7 +4685,97 @@
       "source": "原創日課 2026-12-26 / 5 · 複習",
       "lessonDate": "2026-12-26",
       "chapter": "2026-12-26 日課"
+    },
+    {
+      "id": "lesson:2026-12-27:words:도착하다",
+      "type": "words",
+      "text": "도착하다",
+      "meaning": "到达；抵达",
+      "source": "原創日課 2026-12-27 / 1 · 拓展",
+      "lessonDate": "2026-12-27",
+      "chapter": "2026-12-27 日課"
+    },
+    {
+      "id": "lesson:2026-12-27:sentences:우리 가족은 오후 세 시에 호텔에 도착했어요.",
+      "type": "sentences",
+      "text": "우리 가족은 오후 세 시에 호텔에 도착했어요.",
+      "meaning": "我们一家人下午三点到达了酒店。",
+      "source": "原創日課 2026-12-27 / 1 · 拓展",
+      "lessonDate": "2026-12-27",
+      "chapter": "2026-12-27 日課"
+    },
+    {
+      "id": "lesson:2026-12-27:words:무료",
+      "type": "words",
+      "text": "무료",
+      "meaning": "免费",
+      "source": "原創日課 2026-12-27 / 2 · 拓展",
+      "lessonDate": "2026-12-27",
+      "chapter": "2026-12-27 日課"
+    },
+    {
+      "id": "lesson:2026-12-27:sentences:호텔 수영장은 손님들이 무료로 이용할 수 있어요.",
+      "type": "sentences",
+      "text": "호텔 수영장은 손님들이 무료로 이용할 수 있어요.",
+      "meaning": "酒店游泳池客人们可以免费使用。",
+      "source": "原創日課 2026-12-27 / 2 · 拓展",
+      "lessonDate": "2026-12-27",
+      "chapter": "2026-12-27 日課"
+    },
+    {
+      "id": "lesson:2026-12-27:words:이용하다",
+      "type": "words",
+      "text": "이용하다",
+      "meaning": "使用；利用（设施／服务／交通）",
+      "source": "原創日課 2026-12-27 / 3 · 拓展",
+      "lessonDate": "2026-12-27",
+      "chapter": "2026-12-27 日課"
+    },
+    {
+      "id": "lesson:2026-12-27:sentences:저는 출근할 때 보통 지하철을 자주 이용해요.",
+      "type": "sentences",
+      "text": "저는 출근할 때 보통 지하철을 자주 이용해요.",
+      "meaning": "我上班的时候通常经常坐地铁。",
+      "source": "原創日課 2026-12-27 / 3 · 拓展",
+      "lessonDate": "2026-12-27",
+      "chapter": "2026-12-27 日課"
+    },
+    {
+      "id": "lesson:2026-12-27:words:필요하다",
+      "type": "words",
+      "text": "필요하다",
+      "meaning": "需要；必需",
+      "source": "原創日課 2026-12-27 / 4 · 複習",
+      "lessonDate": "2026-12-27",
+      "chapter": "2026-12-27 日課"
+    },
+    {
+      "id": "lesson:2026-12-27:sentences:여행을 갈 때는 여권과 작은 가방이 필요해요.",
+      "type": "sentences",
+      "text": "여행을 갈 때는 여권과 작은 가방이 필요해요.",
+      "meaning": "去旅行的时候需要护照和小包。",
+      "source": "原創日課 2026-12-27 / 4 · 複習",
+      "lessonDate": "2026-12-27",
+      "chapter": "2026-12-27 日課"
+    },
+    {
+      "id": "lesson:2026-12-27:words:확인하다",
+      "type": "words",
+      "text": "확인하다",
+      "meaning": "确认；核对；检查",
+      "source": "原創日課 2026-12-27 / 5 · 複習",
+      "lessonDate": "2026-12-27",
+      "chapter": "2026-12-27 日課"
+    },
+    {
+      "id": "lesson:2026-12-27:sentences:호텔에 도착한 후에 방 번호를 먼저 확인했어요.",
+      "type": "sentences",
+      "text": "호텔에 도착한 후에 방 번호를 먼저 확인했어요.",
+      "meaning": "到达酒店之后，我先确认了房间号。",
+      "source": "原創日課 2026-12-27 / 5 · 複習",
+      "lessonDate": "2026-12-27",
+      "chapter": "2026-12-27 日課"
     }
   ],
-  "sourceHash": "8a6e35340b7ce45ad98ade8fd5de4a00e552eba5f1b09ec19a42d02927cf836d"
+  "sourceHash": "83f2e3eb301a217e8fe6af44ffe24ec7174621daf47cde345b4394b1fe0454e4"
 }
