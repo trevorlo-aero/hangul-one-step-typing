@@ -5,8 +5,8 @@
     {
       "url": "daily.json",
       "packId": "daily-lessons",
-      "revision": 12,
-      "sha256": "4929b841fd68a4f95d977c5ab94ca5a523352ef5043951e33417ce789ff7093e"
+      "revision": 13,
+      "sha256": "a8cedf3c0dd8ebaf63cf822cebc10c9312952a4d48f8ac66c413ff40d04b4d23"
     }
   ]
 }
