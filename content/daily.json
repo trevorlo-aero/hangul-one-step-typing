@@ -2,9 +2,9 @@
   "kind": "hangul-content-pack",
   "schemaVersion": 1,
   "packId": "daily-lessons",
-  "revision": 12,
+  "revision": 13,
   "title": "每日詞句",
-  "publishedAt": "2026-12-26T14:03:05.868Z",
+  "publishedAt": "2026-12-27T14:02:25.253Z",
   "items": [
     {
       "id": "lesson:2026-11-11:words:일정",
@@ -4775,7 +4775,97 @@
       "source": "原創日課 2026-12-27 / 5 · 複習",
       "lessonDate": "2026-12-27",
       "chapter": "2026-12-27 日課"
+    },
+    {
+      "id": "lesson:2026-12-28:words:소포",
+      "type": "words",
+      "text": "소포",
+      "meaning": "包裹（邮寄物）",
+      "source": "原創日課 2026-12-28 / 1 · 拓展",
+      "lessonDate": "2026-12-28",
+      "chapter": "2026-12-28 日課"
+    },
+    {
+      "id": "lesson:2026-12-28:sentences:오전에 우체국에서 부모님께 소포를 보냈어요.",
+      "type": "sentences",
+      "text": "오전에 우체국에서 부모님께 소포를 보냈어요.",
+      "meaning": "上午在邮局给父母寄了包裹。",
+      "source": "原創日課 2026-12-28 / 1 · 拓展",
+      "lessonDate": "2026-12-28",
+      "chapter": "2026-12-28 日課"
+    },
+    {
+      "id": "lesson:2026-12-28:words:모레",
+      "type": "words",
+      "text": "모레",
+      "meaning": "后天",
+      "source": "原創日課 2026-12-28 / 2 · 拓展",
+      "lessonDate": "2026-12-28",
+      "chapter": "2026-12-28 日課"
+    },
+    {
+      "id": "lesson:2026-12-28:sentences:보통으로 소포를 보내면 모레쯤 도착할 거예요.",
+      "type": "sentences",
+      "text": "보통으로 소포를 보내면 모레쯤 도착할 거예요.",
+      "meaning": "如果用普通方式寄包裹，大概后天会到。",
+      "source": "原創日課 2026-12-28 / 2 · 拓展",
+      "lessonDate": "2026-12-28",
+      "chapter": "2026-12-28 日課"
+    },
+    {
+      "id": "lesson:2026-12-28:words:급하다",
+      "type": "words",
+      "text": "급하다",
+      "meaning": "紧急；急迫；性急",
+      "source": "原創日課 2026-12-28 / 3 · 拓展",
+      "lessonDate": "2026-12-28",
+      "chapter": "2026-12-28 日課"
+    },
+    {
+      "id": "lesson:2026-12-28:sentences:오늘은 급한 일이 있어서 먼저 집에 가야 해요.",
+      "type": "sentences",
+      "text": "오늘은 급한 일이 있어서 먼저 집에 가야 해요.",
+      "meaning": "今天因为有急事，必须先回家了。",
+      "source": "原創日課 2026-12-28 / 3 · 拓展",
+      "lessonDate": "2026-12-28",
+      "chapter": "2026-12-28 日課"
+    },
+    {
+      "id": "lesson:2026-12-28:words:내일",
+      "type": "words",
+      "text": "내일",
+      "meaning": "明天",
+      "source": "原創日課 2026-12-28 / 4 · 複習",
+      "lessonDate": "2026-12-28",
+      "chapter": "2026-12-28 日課"
+    },
+    {
+      "id": "lesson:2026-12-28:sentences:특급으로 보내도 내일 오전에 도착할 수 있어요.",
+      "type": "sentences",
+      "text": "특급으로 보내도 내일 오전에 도착할 수 있어요.",
+      "meaning": "就算用特快寄，明天上午也能送到。",
+      "source": "原創日課 2026-12-28 / 4 · 複習",
+      "lessonDate": "2026-12-28",
+      "chapter": "2026-12-28 日課"
+    },
+    {
+      "id": "lesson:2026-12-28:words:찾다",
+      "type": "words",
+      "text": "찾다",
+      "meaning": "寻找；找回；取（件/钱）",
+      "source": "原創日課 2026-12-28 / 5 · 複習",
+      "lessonDate": "2026-12-28",
+      "chapter": "2026-12-28 日課"
+    },
+    {
+      "id": "lesson:2026-12-28:sentences:수업이 끝난 후에 학교 앞 우체국에서 소포를 찾았어요.",
+      "type": "sentences",
+      "text": "수업이 끝난 후에 학교 앞 우체국에서 소포를 찾았어요.",
+      "meaning": "下课之后在学校前面的邮局取了包裹。",
+      "source": "原創日課 2026-12-28 / 5 · 複習",
+      "lessonDate": "2026-12-28",
+      "chapter": "2026-12-28 日課"
     }
   ],
-  "sourceHash": "83f2e3eb301a217e8fe6af44ffe24ec7174621daf47cde345b4394b1fe0454e4"
+  "sourceHash": "930ce19adb20fced2a6a024877d30f6e2c4d6465e55201152cb2fdc8e4b09083"
 }
