@@ -2,9 +2,9 @@
   "kind": "hangul-content-pack",
   "schemaVersion": 1,
   "packId": "daily-lessons",
-  "revision": 13,
+  "revision": 14,
   "title": "每日詞句",
-  "publishedAt": "2026-12-27T14:02:25.253Z",
+  "publishedAt": "2026-12-28T14:02:33.363Z",
   "items": [
     {
       "id": "lesson:2026-11-11:words:일정",
@@ -4865,7 +4865,97 @@
       "source": "原創日課 2026-12-28 / 5 · 複習",
       "lessonDate": "2026-12-28",
       "chapter": "2026-12-28 日課"
+    },
+    {
+      "id": "lesson:2026-12-29:words:모임",
+      "type": "words",
+      "text": "모임",
+      "meaning": "聚会；社团；集会",
+      "source": "原創日課 2026-12-29 / 1 · 拓展",
+      "lessonDate": "2026-12-29",
+      "chapter": "2026-12-29 日課"
+    },
+    {
+      "id": "lesson:2026-12-29:sentences:이번 주말에 친구들과 같이 대학 동아리 모임에 가요.",
+      "type": "sentences",
+      "text": "이번 주말에 친구들과 같이 대학 동아리 모임에 가요.",
+      "meaning": "这周末我和朋友们一起去大学社团聚会。",
+      "source": "原創日課 2026-12-29 / 1 · 拓展",
+      "lessonDate": "2026-12-29",
+      "chapter": "2026-12-29 日課"
+    },
+    {
+      "id": "lesson:2026-12-29:words:청소하다",
+      "type": "words",
+      "text": "청소하다",
+      "meaning": "打扫；清扫",
+      "source": "原創日課 2026-12-29 / 2 · 拓展",
+      "lessonDate": "2026-12-29",
+      "chapter": "2026-12-29 日課"
+    },
+    {
+      "id": "lesson:2026-12-29:sentences:아침에 일어나자마자 창문을 열고 방을 깨끗하게 청소했어요.",
+      "type": "sentences",
+      "text": "아침에 일어나자마자 창문을 열고 방을 깨끗하게 청소했어요.",
+      "meaning": "早上一起床我就打开窗户，把房间打扫干净了。",
+      "source": "原創日課 2026-12-29 / 2 · 拓展",
+      "lessonDate": "2026-12-29",
+      "chapter": "2026-12-29 日課"
+    },
+    {
+      "id": "lesson:2026-12-29:words:열심히",
+      "type": "words",
+      "text": "열심히",
+      "meaning": "努力地；用功地；认真地",
+      "source": "原創日課 2026-12-29 / 3 · 拓展",
+      "lessonDate": "2026-12-29",
+      "chapter": "2026-12-29 日課"
+    },
+    {
+      "id": "lesson:2026-12-29:sentences:이번 학기에는 말하기와 듣기를 더 열심히 연습할 거예요.",
+      "type": "sentences",
+      "text": "이번 학기에는 말하기와 듣기를 더 열심히 연습할 거예요.",
+      "meaning": "这学期我会更努力地练习口语和听力。",
+      "source": "原創日課 2026-12-29 / 3 · 拓展",
+      "lessonDate": "2026-12-29",
+      "chapter": "2026-12-29 日課"
+    },
+    {
+      "id": "lesson:2026-12-29:words:만들다",
+      "type": "words",
+      "text": "만들다",
+      "meaning": "制作；做（菜/物品）",
+      "source": "原創日課 2026-12-29 / 4 · 複習",
+      "lessonDate": "2026-12-29",
+      "chapter": "2026-12-29 日課"
+    },
+    {
+      "id": "lesson:2026-12-29:sentences:처음이라서 잘 모르지만 맛있는 음식을 한번 만들어 볼게요.",
+      "type": "sentences",
+      "text": "처음이라서 잘 모르지만 맛있는 음식을 한번 만들어 볼게요.",
+      "meaning": "因为是第一次不太懂，但我想试着做一次好吃的菜。",
+      "source": "原創日課 2026-12-29 / 4 · 複習",
+      "lessonDate": "2026-12-29",
+      "chapter": "2026-12-29 日課"
+    },
+    {
+      "id": "lesson:2026-12-29:words:도와주다",
+      "type": "words",
+      "text": "도와주다",
+      "meaning": "帮助；帮忙",
+      "source": "原創日課 2026-12-29 / 5 · 複習",
+      "lessonDate": "2026-12-29",
+      "chapter": "2026-12-29 日課"
+    },
+    {
+      "id": "lesson:2026-12-29:sentences:주말마다 할머니의 무거운 짐을 들어 도와 드려요.",
+      "type": "sentences",
+      "text": "주말마다 할머니의 무거운 짐을 들어 도와 드려요.",
+      "meaning": "每个周末我都会帮忙提奶奶的重行李。",
+      "source": "原創日課 2026-12-29 / 5 · 複習",
+      "lessonDate": "2026-12-29",
+      "chapter": "2026-12-29 日課"
     }
   ],
-  "sourceHash": "930ce19adb20fced2a6a024877d30f6e2c4d6465e55201152cb2fdc8e4b09083"
+  "sourceHash": "340d403056654fba02913cda8f6a79b66abd2efbbfb24f9111674f6683eee342"
 }
