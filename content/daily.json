@@ -2,9 +2,9 @@
   "kind": "hangul-content-pack",
   "schemaVersion": 1,
   "packId": "daily-lessons",
-  "revision": 14,
+  "revision": 15,
   "title": "每日詞句",
-  "publishedAt": "2026-12-28T14:02:33.363Z",
+  "publishedAt": "2026-12-29T14:02:30.363Z",
   "items": [
     {
       "id": "lesson:2026-11-11:words:일정",
@@ -4955,7 +4955,97 @@
       "source": "原創日課 2026-12-29 / 5 · 複習",
       "lessonDate": "2026-12-29",
       "chapter": "2026-12-29 日課"
+    },
+    {
+      "id": "lesson:2026-12-30:words:근처",
+      "type": "words",
+      "text": "근처",
+      "meaning": "附近；周边",
+      "source": "原創日課 2026-12-30 / 1 · 拓展",
+      "lessonDate": "2026-12-30",
+      "chapter": "2026-12-30 日課"
+    },
+    {
+      "id": "lesson:2026-12-30:sentences:우리 집 근처에 조용한 도서관과 공원이 있어요.",
+      "type": "sentences",
+      "text": "우리 집 근처에 조용한 도서관과 공원이 있어요.",
+      "meaning": "我家附近有安静的图书馆和公园。",
+      "source": "原創日課 2026-12-30 / 1 · 拓展",
+      "lessonDate": "2026-12-30",
+      "chapter": "2026-12-30 日課"
+    },
+    {
+      "id": "lesson:2026-12-30:words:유명하다",
+      "type": "words",
+      "text": "유명하다",
+      "meaning": "有名；著名；闻名",
+      "source": "原創日課 2026-12-30 / 2 · 拓展",
+      "lessonDate": "2026-12-30",
+      "chapter": "2026-12-30 日課"
+    },
+    {
+      "id": "lesson:2026-12-30:sentences:그 빵집은 맛있기로 유명해서 항상 손님이 많아요.",
+      "type": "sentences",
+      "text": "그 빵집은 맛있기로 유명해서 항상 손님이 많아요.",
+      "meaning": "那家面包店因为好吃而出名，所以总是客人很多。",
+      "source": "原創日課 2026-12-30 / 2 · 拓展",
+      "lessonDate": "2026-12-30",
+      "chapter": "2026-12-30 日課"
+    },
+    {
+      "id": "lesson:2026-12-30:words:색깔",
+      "type": "words",
+      "text": "색깔",
+      "meaning": "颜色；色彩",
+      "source": "原創日課 2026-12-30 / 3 · 拓展",
+      "lessonDate": "2026-12-30",
+      "chapter": "2026-12-30 日課"
+    },
+    {
+      "id": "lesson:2026-12-30:sentences:이 가방 말고 다른 색깔도 한 번 보여 주세요.",
+      "type": "sentences",
+      "text": "이 가방 말고 다른 색깔도 한 번 보여 주세요.",
+      "meaning": "除了这个包之外，也请给我看看别的颜色。",
+      "source": "原創日課 2026-12-30 / 3 · 拓展",
+      "lessonDate": "2026-12-30",
+      "chapter": "2026-12-30 日課"
+    },
+    {
+      "id": "lesson:2026-12-30:words:식당",
+      "type": "words",
+      "text": "식당",
+      "meaning": "餐厅；食堂",
+      "source": "原創日課 2026-12-30 / 4 · 複習",
+      "lessonDate": "2026-12-30",
+      "chapter": "2026-12-30 日課"
+    },
+    {
+      "id": "lesson:2026-12-30:sentences:점심시간에는 회사 식당에 사람이 너무 많아서 조금 기다릴 수도 있어요.",
+      "type": "sentences",
+      "text": "점심시간에는 회사 식당에 사람이 너무 많아서 조금 기다릴 수도 있어요.",
+      "meaning": "午饭时间公司餐厅里人太多，有可能会稍微等一下。",
+      "source": "原創日課 2026-12-30 / 4 · 複習",
+      "lessonDate": "2026-12-30",
+      "chapter": "2026-12-30 日課"
+    },
+    {
+      "id": "lesson:2026-12-30:words:팔다",
+      "type": "words",
+      "text": "팔다",
+      "meaning": "卖；销售",
+      "source": "原創日課 2026-12-30 / 5 · 複習",
+      "lessonDate": "2026-12-30",
+      "chapter": "2026-12-30 日課"
+    },
+    {
+      "id": "lesson:2026-12-30:sentences:이 가게에서는 아침마다 신선한 과일과 빵을 팔아요.",
+      "type": "sentences",
+      "text": "이 가게에서는 아침마다 신선한 과일과 빵을 팔아요.",
+      "meaning": "这家店每天早上都卖新鲜的水果和面包。",
+      "source": "原創日課 2026-12-30 / 5 · 複習",
+      "lessonDate": "2026-12-30",
+      "chapter": "2026-12-30 日課"
     }
   ],
-  "sourceHash": "340d403056654fba02913cda8f6a79b66abd2efbbfb24f9111674f6683eee342"
+  "sourceHash": "9dda262a322a8fc0bcc0140b61ea81808f21d2e133b61863a2ba4d6c2ecc2a5f"
 }
