@@ -2,9 +2,9 @@
   "kind": "hangul-content-pack",
   "schemaVersion": 1,
   "packId": "daily-lessons",
-  "revision": 15,
+  "revision": 16,
   "title": "每日詞句",
-  "publishedAt": "2026-12-29T14:02:30.363Z",
+  "publishedAt": "2026-12-31T14:03:38.228Z",
   "items": [
     {
       "id": "lesson:2026-11-11:words:일정",
@@ -5045,7 +5045,97 @@
       "source": "原創日課 2026-12-30 / 5 · 複習",
       "lessonDate": "2026-12-30",
       "chapter": "2026-12-30 日課"
+    },
+    {
+      "id": "lesson:2027-01-01:words:여권",
+      "type": "words",
+      "text": "여권",
+      "meaning": "护照",
+      "source": "原創日課 2027-01-01 / 1 · 拓展",
+      "lessonDate": "2027-01-01",
+      "chapter": "2027-01-01 日課"
+    },
+    {
+      "id": "lesson:2027-01-01:sentences:외국에 여행을 가려면 여권을 미리 만들어야 해요.",
+      "type": "sentences",
+      "text": "외국에 여행을 가려면 여권을 미리 만들어야 해요.",
+      "meaning": "如果想去国外旅行，必须提前办好护照。",
+      "source": "原創日課 2027-01-01 / 1 · 拓展",
+      "lessonDate": "2027-01-01",
+      "chapter": "2027-01-01 日課"
+    },
+    {
+      "id": "lesson:2027-01-01:words:가깝다",
+      "type": "words",
+      "text": "가깝다",
+      "meaning": "近；距离近",
+      "source": "原創日課 2027-01-01 / 2 · 拓展",
+      "lessonDate": "2027-01-01",
+      "chapter": "2027-01-01 日課"
+    },
+    {
+      "id": "lesson:2027-01-01:sentences:우리 집에서 지하철역이 가까워서 출근하기가 편해요.",
+      "type": "sentences",
+      "text": "우리 집에서 지하철역이 가까워서 출근하기가 편해요.",
+      "meaning": "我家离地铁站很近，所以上班很方便。",
+      "source": "原創日課 2027-01-01 / 2 · 拓展",
+      "lessonDate": "2027-01-01",
+      "chapter": "2027-01-01 日課"
+    },
+    {
+      "id": "lesson:2027-01-01:words:백화점",
+      "type": "words",
+      "text": "백화점",
+      "meaning": "百货商店；百货公司",
+      "source": "原創日課 2027-01-01 / 3 · 拓展",
+      "lessonDate": "2027-01-01",
+      "chapter": "2027-01-01 日課"
+    },
+    {
+      "id": "lesson:2027-01-01:sentences:주말에 백화점 안에 있는 옷 가게에서 모자를 샀어요.",
+      "type": "sentences",
+      "text": "주말에 백화점 안에 있는 옷 가게에서 모자를 샀어요.",
+      "meaning": "周末我在百货商店里面的服装店买了帽子。",
+      "source": "原創日課 2027-01-01 / 3 · 拓展",
+      "lessonDate": "2027-01-01",
+      "chapter": "2027-01-01 日課"
+    },
+    {
+      "id": "lesson:2027-01-01:words:끝나다",
+      "type": "words",
+      "text": "끝나다",
+      "meaning": "结束；完结；下课/下班",
+      "source": "原創日課 2027-01-01 / 4 · 複習",
+      "lessonDate": "2027-01-01",
+      "chapter": "2027-01-01 日課"
+    },
+    {
+      "id": "lesson:2027-01-01:sentences:오늘 회사 일이 늦게 끝나서 친구와 저녁을 못 먹었어요.",
+      "type": "sentences",
+      "text": "오늘 회사 일이 늦게 끝나서 친구와 저녁을 못 먹었어요.",
+      "meaning": "今天公司工作结束得很晚，所以没能和朋友吃晚饭。",
+      "source": "原創日課 2027-01-01 / 4 · 複習",
+      "lessonDate": "2027-01-01",
+      "chapter": "2027-01-01 日課"
+    },
+    {
+      "id": "lesson:2027-01-01:words:일찍",
+      "type": "words",
+      "text": "일찍",
+      "meaning": "早；提早",
+      "source": "原創日課 2027-01-01 / 5 · 複習",
+      "lessonDate": "2027-01-01",
+      "chapter": "2027-01-01 日課"
+    },
+    {
+      "id": "lesson:2027-01-01:sentences:내일 아침에 공항에 일찍 가려면 오늘 밤에 일찍 자야 해요.",
+      "type": "sentences",
+      "text": "내일 아침에 공항에 일찍 가려면 오늘 밤에 일찍 자야 해요.",
+      "meaning": "明天早上如果想早点去机场，今晚必须早睡。",
+      "source": "原創日課 2027-01-01 / 5 · 複習",
+      "lessonDate": "2027-01-01",
+      "chapter": "2027-01-01 日課"
     }
   ],
-  "sourceHash": "9dda262a322a8fc0bcc0140b61ea81808f21d2e133b61863a2ba4d6c2ecc2a5f"
+  "sourceHash": "581db27a617a9e01e7b850a1f1249054748fd4a61dd966d6ac5141d74a3def54"
 }
