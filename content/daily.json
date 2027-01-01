@@ -2,9 +2,9 @@
   "kind": "hangul-content-pack",
   "schemaVersion": 1,
   "packId": "daily-lessons",
-  "revision": 16,
+  "revision": 17,
   "title": "每日詞句",
-  "publishedAt": "2026-12-31T14:03:38.228Z",
+  "publishedAt": "2027-01-01T14:02:21.487Z",
   "items": [
     {
       "id": "lesson:2026-11-11:words:일정",
@@ -5135,7 +5135,97 @@
       "source": "原創日課 2027-01-01 / 5 · 複習",
       "lessonDate": "2027-01-01",
       "chapter": "2027-01-01 日課"
+    },
+    {
+      "id": "lesson:2027-01-02:words:빵",
+      "type": "words",
+      "text": "빵",
+      "meaning": "面包",
+      "source": "原創日課 2027-01-02 / 1 · 拓展",
+      "lessonDate": "2027-01-02",
+      "chapter": "2027-01-02 日課"
+    },
+    {
+      "id": "lesson:2027-01-02:sentences:주말 아침에 집에서 따뜻한 빵과 우유를 먹었어요.",
+      "type": "sentences",
+      "text": "주말 아침에 집에서 따뜻한 빵과 우유를 먹었어요.",
+      "meaning": "周末早上在家里吃了热乎乎的面包和牛奶。",
+      "source": "原創日課 2027-01-02 / 1 · 拓展",
+      "lessonDate": "2027-01-02",
+      "chapter": "2027-01-02 日課"
+    },
+    {
+      "id": "lesson:2027-01-02:words:직접",
+      "type": "words",
+      "text": "직접",
+      "meaning": "亲自；直接；亲手",
+      "source": "原創日課 2027-01-02 / 2 · 拓展",
+      "lessonDate": "2027-01-02",
+      "chapter": "2027-01-02 日課"
+    },
+    {
+      "id": "lesson:2027-01-02:sentences:할머니 생신이라서 케이크를 시장에서 사지 않고 직접 만들었어요.",
+      "type": "sentences",
+      "text": "할머니 생신이라서 케이크를 시장에서 사지 않고 직접 만들었어요.",
+      "meaning": "因为是奶奶生日，我没有去市场买蛋糕，而是亲手做了。",
+      "source": "原創日課 2027-01-02 / 2 · 拓展",
+      "lessonDate": "2027-01-02",
+      "chapter": "2027-01-02 日課"
+    },
+    {
+      "id": "lesson:2027-01-02:words:부탁하다",
+      "type": "words",
+      "text": "부탁하다",
+      "meaning": "拜托；请求",
+      "source": "原創日課 2027-01-02 / 3 · 拓展",
+      "lessonDate": "2027-01-02",
+      "chapter": "2027-01-02 日課"
+    },
+    {
+      "id": "lesson:2027-01-02:sentences:오늘 바쁘시면 이 일은 다른 친구에게 부탁해 볼게요.",
+      "type": "sentences",
+      "text": "오늘 바쁘시면 이 일은 다른 친구에게 부탁해 볼게요.",
+      "meaning": "如果您今天忙的话，这件事我就试试拜托别的朋友。",
+      "source": "原創日課 2027-01-02 / 3 · 拓展",
+      "lessonDate": "2027-01-02",
+      "chapter": "2027-01-02 日課"
+    },
+    {
+      "id": "lesson:2027-01-02:words:바쁘다",
+      "type": "words",
+      "text": "바쁘다",
+      "meaning": "忙；忙碌",
+      "source": "原創日課 2027-01-02 / 4 · 複習",
+      "lessonDate": "2027-01-02",
+      "chapter": "2027-01-02 日課"
+    },
+    {
+      "id": "lesson:2027-01-02:sentences:요즘 회사가 너무 바빠서 주말에도 쉴 시간이 부족해요.",
+      "type": "sentences",
+      "text": "요즘 회사가 너무 바빠서 주말에도 쉴 시간이 부족해요.",
+      "meaning": "最近公司太忙了，连周末也没有足够的休息时间。",
+      "source": "原創日課 2027-01-02 / 4 · 複習",
+      "lessonDate": "2027-01-02",
+      "chapter": "2027-01-02 日課"
+    },
+    {
+      "id": "lesson:2027-01-02:words:배우다",
+      "type": "words",
+      "text": "배우다",
+      "meaning": "学；学习（技能/语言）",
+      "source": "原創日課 2027-01-02 / 5 · 複習",
+      "lessonDate": "2027-01-02",
+      "chapter": "2027-01-02 日課"
+    },
+    {
+      "id": "lesson:2027-01-02:sentences:친구의 설명이 쉬워서 한국어를 아주 재미있게 배우고 있어요.",
+      "type": "sentences",
+      "text": "친구의 설명이 쉬워서 한국어를 아주 재미있게 배우고 있어요.",
+      "meaning": "因为朋友的讲解很浅显，我正在非常有趣地学习韩语。",
+      "source": "原創日課 2027-01-02 / 5 · 複習",
+      "lessonDate": "2027-01-02",
+      "chapter": "2027-01-02 日課"
     }
   ],
-  "sourceHash": "581db27a617a9e01e7b850a1f1249054748fd4a61dd966d6ac5141d74a3def54"
+  "sourceHash": "2600723926106e40c22ae23c44512a9b1f0937a2255bb0a190c20ea3accad2a7"
 }
