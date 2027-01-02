@@ -2,9 +2,9 @@
   "kind": "hangul-content-pack",
   "schemaVersion": 1,
   "packId": "daily-lessons",
-  "revision": 17,
+  "revision": 18,
   "title": "每日詞句",
-  "publishedAt": "2027-01-01T14:02:21.487Z",
+  "publishedAt": "2027-01-02T14:02:44.854Z",
   "items": [
     {
       "id": "lesson:2026-11-11:words:일정",
@@ -5225,7 +5225,97 @@
       "source": "原創日課 2027-01-02 / 5 · 複習",
       "lessonDate": "2027-01-02",
       "chapter": "2027-01-02 日課"
+    },
+    {
+      "id": "lesson:2027-01-03:words:은행",
+      "type": "words",
+      "text": "은행",
+      "meaning": "银行",
+      "source": "原創日課 2027-01-03 / 1 · 拓展",
+      "lessonDate": "2027-01-03",
+      "chapter": "2027-01-03 日課"
+    },
+    {
+      "id": "lesson:2027-01-03:sentences:학교 근처 은행에서 돈을 찾으려고 잠깐 들렀어요.",
+      "type": "sentences",
+      "text": "학교 근처 은행에서 돈을 찾으려고 잠깐 들렀어요.",
+      "meaning": "为了在学校附近的银行取钱，我顺路进去了一下。",
+      "source": "原創日課 2027-01-03 / 1 · 拓展",
+      "lessonDate": "2027-01-03",
+      "chapter": "2027-01-03 日課"
+    },
+    {
+      "id": "lesson:2027-01-03:words:미술관",
+      "type": "words",
+      "text": "미술관",
+      "meaning": "美术馆",
+      "source": "原創日課 2027-01-03 / 2 · 拓展",
+      "lessonDate": "2027-01-03",
+      "chapter": "2027-01-03 日課"
+    },
+    {
+      "id": "lesson:2027-01-03:sentences:이번 주말에 친구들과 같이 시내 미술관을 구경하러 갈 거예요.",
+      "type": "sentences",
+      "text": "이번 주말에 친구들과 같이 시내 미술관을 구경하러 갈 거예요.",
+      "meaning": "这周末我将和朋友们一起去参观市中心的美术馆。",
+      "source": "原創日課 2027-01-03 / 2 · 拓展",
+      "lessonDate": "2027-01-03",
+      "chapter": "2027-01-03 日課"
+    },
+    {
+      "id": "lesson:2027-01-03:words:입구",
+      "type": "words",
+      "text": "입구",
+      "meaning": "入口",
+      "source": "原創日課 2027-01-03 / 3 · 拓展",
+      "lessonDate": "2027-01-03",
+      "chapter": "2027-01-03 日課"
+    },
+    {
+      "id": "lesson:2027-01-03:sentences:미술관 입구에 가방과 우산을 맡기는 곳이 있어요.",
+      "type": "sentences",
+      "text": "미술관 입구에 가방과 우산을 맡기는 곳이 있어요.",
+      "meaning": "美术馆入口处有寄存包和雨伞的地方。",
+      "source": "原創日課 2027-01-03 / 3 · 拓展",
+      "lessonDate": "2027-01-03",
+      "chapter": "2027-01-03 日課"
+    },
+    {
+      "id": "lesson:2027-01-03:words:돈",
+      "type": "words",
+      "text": "돈",
+      "meaning": "钱；金钱",
+      "source": "原創日課 2027-01-03 / 4 · 複習",
+      "lessonDate": "2027-01-03",
+      "chapter": "2027-01-03 日課"
+    },
+    {
+      "id": "lesson:2027-01-03:sentences:은행에서 돈을 찾은 후에 바로 백화점에 갈 거예요.",
+      "type": "sentences",
+      "text": "은행에서 돈을 찾은 후에 바로 백화점에 갈 거예요.",
+      "meaning": "在银行取完钱之后，我将直接去百货商店。",
+      "source": "原創日課 2027-01-03 / 4 · 複習",
+      "lessonDate": "2027-01-03",
+      "chapter": "2027-01-03 日課"
+    },
+    {
+      "id": "lesson:2027-01-03:words:연락하다",
+      "type": "words",
+      "text": "연락하다",
+      "meaning": "联系；联络",
+      "source": "原創日課 2027-01-03 / 5 · 複習",
+      "lessonDate": "2027-01-03",
+      "chapter": "2027-01-03 日課"
+    },
+    {
+      "id": "lesson:2027-01-03:sentences:입구에 도착하시면 저에게 먼저 전화로 연락해 주세요.",
+      "type": "sentences",
+      "text": "입구에 도착하시면 저에게 먼저 전화로 연락해 주세요.",
+      "meaning": "您到了入口的话，请先打电话联系我。",
+      "source": "原創日課 2027-01-03 / 5 · 複習",
+      "lessonDate": "2027-01-03",
+      "chapter": "2027-01-03 日課"
     }
   ],
-  "sourceHash": "2600723926106e40c22ae23c44512a9b1f0937a2255bb0a190c20ea3accad2a7"
+  "sourceHash": "56002f9f70ce1487cc75e8844b849536142824b253036e52cc3d1b409ad7321f"
 }
